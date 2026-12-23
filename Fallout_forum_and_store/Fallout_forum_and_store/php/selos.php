@@ -44,7 +44,7 @@ $s5 = $quoc + 2;
 break;
 }
 
-$str = "Selos de cinco: $s5 :: Selos de três: $s3";
+$str = "Five-cent stamps: $s5 :: Three-cent stamps: $s3";
 } else {
 if ($euros === 3) {
 $s5 = 0;
@@ -58,10 +58,10 @@ $s3 = 0;
 } else {
 $s5 = 0;
 $s3 = 0;
-$str .= "Devolução dos euros. ";
+$str .= "Euros returned. ";
 }
 
-$str .= "Selos de cinco: $s5 :: Selos de três: $s3";
+$str .= "Five-cent stamps: $s5 :: Three-cent stamps: $s3";
 }
 
 return $str;

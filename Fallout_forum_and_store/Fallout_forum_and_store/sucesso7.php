@@ -55,9 +55,9 @@
 </head>
 <body>
 <div class="container">
-    <h1>✅ Sucesso!</h1>
-    <p>Compra efetuada com sucesso verifique o seu registo para confirmar</p>
-    <a href="lista_compras.php"><button class="button">ir para registo de compras</button></a>
+    <h1>✅ Success!</h1>
+    <p>Purchase completed successfully. Check your history to confirm</p>
+    <a href="lista_compras.php"><button class="button">go to purchase history</button></a>
 </div>
 </body>
 </html>

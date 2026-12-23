@@ -18,7 +18,7 @@ $stmt->execute();
 $vendas = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
 if (empty($vendas)) {
-    echo "Nenhuma compra encontrada para o usuário: " . htmlspecialchars($comprador);
+    echo "No purchases found for user: " . htmlspecialchars($comprador);
     exit;
 }
 ?>
@@ -112,7 +112,7 @@ if (empty($vendas)) {
                 <li class="nav__item">
                     <a href="jogos.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Jogos</span>
+                        <span>Games</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -172,7 +172,7 @@ if (empty($vendas)) {
                         <li><a href="loginesignin1.php">Login</a></li>
                         <li><a href="loginesignin1.php">Sign in</a></li>
                         <li><a href="queixas2.php">Queixas</a></li>
-                        <li><a href="localizacao2.html">Localização</a></li>
+                        <li><a href="localizacao2.html">Location</a></li>
                         <li><a href="lista_compras.php">Compras</a></li>
                         <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
                     </ul>
@@ -205,14 +205,14 @@ if (empty($vendas)) {
     </nav>
 </header>
 <main class="modular">
-    <h2 class="mb-4">Histórico de Compras</h2>
+    <h2 class="mb-4">Purchase History</h2>
     <table id="vendasTable" class="table table-striped">
         <thead>
         <tr>
             <th>ID</th>
             <th>Produto</th>
-            <th>Preço</th>
-            <th>Data da Compra</th>
+            <th>Price</th>
+            <th>Purchase Date</th>
         </tr>
         </thead>
         <tbody>
@@ -251,13 +251,13 @@ if (empty($vendas)) {
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -265,7 +265,7 @@ if (empty($vendas)) {
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

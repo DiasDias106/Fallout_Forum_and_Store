@@ -30,13 +30,13 @@ class JogoDados extends Jogo {
             quantidade = this.dados[1] * 2 * aposta;
             iframe.src = iframe.src.replace('&autoplay=0', '&autoplay=1');
             iframe.src = iframe.src.replace('&mute=1', '&mute=0');
-            resultado = `🦾 Parabéns ${this.jogador}! Você ganhou ${quantidade}!`;
+            resultado = `🦾 Congratulations ${this.jogador}! You won ${quantidade}!`;
         } else {
 
             quantidade = aposta;
             iframe.src = iframe.src.replace('&autoplay=0', '&autoplay=1');
             iframe.src = iframe.src.replace('&mute=1', '&mute=0');
-            resultado = `☢️ Que pena, ${this.jogador}. Você perdeu ${quantidade}.`;
+            resultado = `☢️ Too bad, ${this.jogador}. You lost ${quantidade}.`;
         }
 
         this.mostrarResultado(resultado);
@@ -67,13 +67,13 @@ class JogoDados extends Jogo {
             .then(response => response.json())
             .then(data => {
                 if (data.status === 'success') {
-                    console.log('Resultado salvo com sucesso');
+                    console.log('Result saved successfully');
                 } else {
-                    console.log('Erro ao salvar resultado');
+                    console.log('Error saving the result');
                 }
             })
             .catch(error => {
-                console.error('Erro ao salvar:', error);
+                console.error('Error saving:', error);
             });
     }
 }
@@ -83,7 +83,7 @@ document.getElementById("btjogar").addEventListener("click", () => {
     const jogador = document.getElementById("txtjogador").value;
 
     if (!jogador) {
-        alert("Por favor, preencha o nome do jogador.");
+        alert("Please enter the player's name.");
         return;
     }
 

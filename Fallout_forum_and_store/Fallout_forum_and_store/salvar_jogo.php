@@ -12,9 +12,9 @@ VALUES (?, ?, ?, ?)";
     try {
         $stmt = $pdo->prepare($sql);
         $stmt->execute([$nome_jogador, $numero_escolhido, $numero_correto, $tentativas]);
-        echo "Dados salvos com sucesso!";
+        echo "Data saved successfully!";
     } catch (PDOException $e) {
-        echo "Erro ao salvar dados: " . $e->getMessage();
+        echo "Error saving data: " . $e->getMessage();
     }
 }
 ?>

@@ -12,7 +12,7 @@ try {
     $stmt->execute([$id]);
     $jogo = $stmt->fetch(PDO::FETCH_ASSOC);
 } catch (PDOException $e) {
-    die("Erro ao buscar jogo: " . $e->getMessage());
+    die("Error fetching the game: " . $e->getMessage());
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -27,7 +27,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         header("Location: leaderboard_adnum.php");
         exit;
     } catch (PDOException $e) {
-        echo "Erro ao atualizar: " . $e->getMessage();
+        echo "Error updating: " . $e->getMessage();
     }
 }
 ?>
@@ -54,21 +54,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 <div class="container mt-5">
-    <h2>Editar Jogo</h2>
+    <h2>Edit Game</h2>
     <form method="POST">
-        <label for="nome_jogador">Nome do Jogador</label>
+        <label for="nome_jogador">Player Name</label>
         <input type="text" name="nome_jogador" class="form-control" value="<?= htmlspecialchars($jogo['nome_jogador']) ?>" required>
 
-        <label for="numero_escolhido">Número Escolhido</label>
+        <label for="numero_escolhido">Chosen Number</label>
         <input type="number" name="numero_escolhido" class="form-control" value="<?= htmlspecialchars($jogo['numero_escolhido']) ?>" required>
 
-        <label for="numero_correto">Número Correto</label>
+        <label for="numero_correto">Correct Number</label>
         <input type="number" name="numero_correto" class="form-control" value="<?= htmlspecialchars($jogo['numero_correto']) ?>" required>
 
         <label for="tentativas">Tentativas</label>
         <input type="number" name="tentativas" class="form-control" value="<?= htmlspecialchars($jogo['tentativas']) ?>" required>
 
-        <button type="submit" class="btn btn-success mt-3">Salvar Alterações</button>
+        <button type="submit" class="btn btn-success mt-3">Save Changes</button>
         <a href="leaderboard_adnum.php" class="btn btn-secondary mt-3">Cancelar</a>
     </form>
 </div>

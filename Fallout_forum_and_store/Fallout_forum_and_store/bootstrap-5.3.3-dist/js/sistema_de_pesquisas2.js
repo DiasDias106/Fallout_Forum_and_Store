@@ -13,7 +13,7 @@ document.getElementById("pesquisa").addEventListener("keyup", function() {
 
                 if (data.length === 0) {
                     const noResult = document.createElement("div");
-                    noResult.textContent = "Nenhuma sugestão encontrada";
+                    noResult.textContent = "No suggestions found";
                     noResult.className = "sug";
                     ssDiv.appendChild(noResult);
                 }
@@ -29,7 +29,7 @@ document.getElementById("pesquisa").addEventListener("keyup", function() {
                     ssDiv.appendChild(div);
                 });
             })
-            .catch(error => console.error("Erro ao buscar sugestões:", error));
+            .catch(error => console.error("Error fetching suggestions:", error));
     } else {
         ssDiv.classList.remove('show');
         ssDiv.innerHTML = "";

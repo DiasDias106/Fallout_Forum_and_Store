@@ -6,7 +6,7 @@
         "id": 1,
         "name": "Vault Boy",
         "role": "Mascot",
-        "description": "Símbolo icônico do universo Fallout, representando as habilidades e vantagens do jogador.",
+        "description": "Iconic symbol of the Fallout universe, representing the player's skills and perks.",
         "origin": "Vault-Tec",
         "special": {
           "strength": 5,
@@ -22,7 +22,7 @@
         "id": 2,
         "name": "Dogmeat",
         "role": "Companheiro",
-        "description": "Um fiel cão companheiro encontrado em várias versões do jogo.",
+        "description": "A loyal dog companion found in several games of the series.",
         "origin": "Wasteland",
         "abilities": ["farejar inimigos", "localizar itens", "atacar inimigos"]
       },
@@ -30,7 +30,7 @@
         "id": 3,
         "name": "The Lone Wanderer",
         "role": "Protagonista",
-        "description": "O personagem principal de Fallout 3, um jovem que deixa o Vault 101 para encontrar seu pai.",
+        "description": "The main character of Fallout 3, a young person who leaves Vault 101 to find their father.",
         "origin": "Vault 101",
         "special": {
           "strength": 5,
@@ -46,7 +46,7 @@
         "id": 4,
         "name": "The Courier",
         "role": "Protagonista",
-        "description": "O personagem principal de Fallout: New Vegas, um mensageiro que sobrevive a uma tentativa de assassinato.",
+        "description": "The main character of Fallout: New Vegas, a courier who survives an assassination attempt.",
         "origin": "Mojave Wasteland",
         "special": {
           "strength": 5,
@@ -61,16 +61,16 @@
       {
         "id": 5,
         "name": "Mr. House",
-        "role": "Antagonista/Possível Aliado",
-        "description": "O magnata responsável pela revitalização de The Strip em New Vegas.",
+        "role": "Antagonist/Possible Ally",
+        "description": "The tycoon behind the revival of The Strip in New Vegas.",
         "origin": "Las Vegas",
-        "abilities": ["Planejamento estratégico", "Controle de robôs securitrons", "Liderança"]
+        "abilities": ["Strategic planning", "Securitron robot control", "Leadership"]
       },
       {
         "id": 6,
         "name": "Hancock",
         "role": "Companheiro",
-        "description": "O carismático líder de Goodneighbor, conhecido por seu comportamento relaxado e postura justa.",
+        "description": "The charismatic leader of Goodneighbor, known for his relaxed manner and sense of fairness.",
         "origin": "Goodneighbor",
         "special": {
           "strength": 3,
@@ -86,31 +86,31 @@
         "id": 7,
         "name": "Piper Wright",
         "role": "Companheira",
-        "description": "Uma jornalista ousada da Commonwealth, que busca a verdade acima de tudo.",
+        "description": "A bold Commonwealth journalist who seeks the truth above all else.",
         "origin": "Diamond City",
-        "abilities": ["Persuasão", "Investigação", "Habilidades de combate moderadas"]
+        "abilities": ["Persuasion", "Investigation", "Moderate combat skills"]
       },
       {
         "id": 8,
         "name": "Nick Valentine",
         "role": "Companheiro",
-        "description": "Um detetive synth com personalidade charmosa e ética irrepreensível.",
+        "description": "A synth detective with a charming personality and impeccable ethics.",
         "origin": "Diamond City",
-        "abilities": ["Hacking", "Investigação", "Combate"]
+        "abilities": ["Hacking", "Investigation", "Combate"]
       },
       {
         "id": 9,
         "name": "Liberty Prime",
-        "role": "Arma de Guerra",
-        "description": "Um enorme robô de batalha criado para lutar contra forças comunistas.",
+        "role": "Weapon of War",
+        "description": "A huge battle robot built to fight communist forces.",
         "origin": "Brotherhood of Steel",
-        "abilities": ["Lançar bombas nucleares", "Disparos laser", "Propaganda anti-comunista"]
+        "abilities": ["Launching nuclear bombs", "Disparos laser", "Propaganda anti-comunista"]
       },
       {
         "id": 10,
         "name": "Elder Maxson",
-        "role": "Líder",
-        "description": "O jovem e idealista líder da Brotherhood of Steel em Fallout 4.",
+        "role": "Leader",
+        "description": "The young, idealistic leader of the Brotherhood of Steel in Fallout 4.",
         "origin": "Brotherhood of Steel",
         "special": {
           "strength": 6,
@@ -125,24 +125,24 @@
       {
         "id": 11,
         "name": "Caesar",
-        "role": "Antagonista/Líder",
-        "description": "O imperioso líder da Legião de César em Fallout: New Vegas.",
+        "role": "Antagonist/Leader",
+        "description": "The imperious leader of Caesar's Legion in Fallout: New Vegas.",
         "origin": "Mojave Wasteland",
-        "abilities": ["Liderança", "Manipulação", "Combate"]
+        "abilities": ["Leadership", "Manipulation", "Combate"]
       },
       {
         "id": 12,
         "name": "Father",
-        "role": "Líder",
-        "description": "O enigmático líder do Instituto em Fallout 4.",
+        "role": "Leader",
+        "description": "The enigmatic leader of the Institute in Fallout 4.",
         "origin": "The Institute",
-        "abilities": ["Planejamento estratégico", "Manipulação", "Avanços tecnológicos"]
+        "abilities": ["Strategic planning", "Manipulation", "Technological advances"]
       },
         {
           "id": 13,
           "name": "Raul Tejada",
           "role": "Companheiro",
-          "description": "Um ghoul mecânico habilidoso e filósofo cínico que vive em Black Mountain.",
+          "description": "A skilled ghoul mechanic and cynical philosopher who lives at Black Mountain.",
           "origin": "Mojave Wasteland",
           "special": {
             "strength": 5,
@@ -158,15 +158,15 @@
           "id": 14,
           "name": "Arcade Gannon",
           "role": "Companheiro",
-          "description": "Um cientista brilhante e idealista associado aos Remanescentes da Enclave.",
+          "description": "A brilliant, idealistic scientist linked to the Enclave Remnants.",
           "origin": "Mojave Wasteland",
-          "abilities": ["Medicina avançada", "Ciência avançada"]
+          "abilities": ["Advanced medicine", "Advanced science"]
         },
         {
           "id": 15,
           "name": "Veronica Santangelo",
           "role": "Companheira",
-          "description": "Uma escriba da Brotherhood of Steel interessada em tecnologia e reforma.",
+          "description": "A Brotherhood of Steel scribe interested in technology and reform.",
           "origin": "Hidden Valley",
           "special": {
             "strength": 6,
@@ -182,15 +182,15 @@
           "id": 16,
           "name": "Joshua Graham",
           "role": "Aliado",
-          "description": "Ex-mão direita de Caesar, agora líder espiritual do New Canaan.",
+          "description": "Caesar's former right hand, now spiritual leader of New Canaan.",
           "origin": "Zion Canyon",
-          "abilities": ["Combate", "Estratégia militar"]
+          "abilities": ["Combate", "Military strategy"]
         },
         {
           "id": 17,
           "name": "Boone",
           "role": "Companheiro",
-          "description": "Um ex-atirador da NCR marcado por traumas pessoais.",
+          "description": "A former NCR sniper scarred by personal trauma.",
           "origin": "Mojave Wasteland",
           "special": {
             "strength": 6,
@@ -206,15 +206,15 @@
           "id": 18,
           "name": "Preston Garvey",
           "role": "Companheiro",
-          "description": "Líder dos Minutemen, dedicado a proteger os colonos da Commonwealth.",
+          "description": "Leader of the Minutemen, devoted to protecting the Commonwealth's settlers.",
           "origin": "Commonwealth",
-          "abilities": ["Organização de assentamentos", "Combate"]
+          "abilities": ["Settlement organisation", "Combate"]
         },
         {
           "id": 19,
           "name": "Strong",
           "role": "Companheiro",
-          "description": "Um supermutante em busca do 'Milk of Human Kindness'.",
+          "description": "A super mutant searching for the 'Milk of Human Kindness'.",
           "origin": "Trinity Tower",
           "special": {
             "strength": 10,
@@ -230,31 +230,31 @@
           "id": 20,
           "name": "MacCready",
           "role": "Companheiro",
-          "description": "Um ex-líder de Little Lamplight que se tornou um mercenário habilidoso.",
+          "description": "A former leader of Little Lamplight who became a skilled mercenary.",
           "origin": "Little Lamplight",
-          "abilities": ["Tiro preciso", "Estratégia de combate"]
+          "abilities": ["Tiro preciso", "Combat strategy"]
         },
         {
           "id": 21,
           "name": "Curie",
           "role": "Companheira",
-          "description": "Uma robô médica que busca explorar sua humanidade.",
+          "description": "A medical robot who wants to explore her humanity.",
           "origin": "Vault 81",
-          "abilities": ["Medicina", "Ciência"]
+          "abilities": ["Medicina", "Science"]
         },
         {
           "id": 22,
           "name": "X6-88",
           "role": "Companheiro",
-          "description": "Um Courser frio e eficiente a serviço do Instituto.",
+          "description": "A cold, efficient Courser serving the Institute.",
           "origin": "The Institute",
-          "abilities": ["Hacking", "Combate avançado"]
+          "abilities": ["Hacking", "Advanced combat"]
         },
         {
           "id": 23,
           "name": "Elder Lyons",
-          "role": "Líder",
-          "description": "O líder progressista da Irmandade do Aço em Fallout 3.",
+          "role": "Leader",
+          "description": "The progressive leader of the Brotherhood of Steel in Fallout 3.",
           "origin": "Capital Wasteland",
           "special": {
             "strength": 5,
@@ -269,8 +269,8 @@
         {
           "id": 24,
           "name": "Clover",
-          "role": "Mercenária",
-          "description": "Uma escrava armada e leal ao jogador, vendida em Paradise Falls.",
+          "role": "Mercenary",
+          "description": "An armed slave loyal to the player, sold at Paradise Falls.",
           "origin": "Capital Wasteland",
           "abilities": ["Combate"]
         },
@@ -278,23 +278,23 @@
           "id": 25,
           "name": "Mothership Zeta Alien Captain",
           "role": "Antagonista",
-          "description": "O comandante da nave alienígena em Fallout 3.",
+          "description": "The commander of the alien ship in Fallout 3.",
           "origin": "Mothership Zeta",
-          "abilities": ["Tecnologia alienígena avançada", "Combate"]
+          "abilities": ["Advanced alien technology", "Combate"]
         },
         {
           "id": 26,
           "name": "Father Elijah",
           "role": "Antagonista",
-          "description": "Um ex-membro da Irmandade do Aço, obcecado por tecnologia antiga.",
+          "description": "A former Brotherhood of Steel member obsessed with old technology.",
           "origin": "Sierra Madre",
-          "abilities": ["Ciência", "Estratégia militar"]
+          "abilities": ["Science", "Military strategy"]
         },
         {
           "id": 27,
           "name": "Lily Bowen",
           "role": "Companheira",
-          "description": "Uma supermutante idosa com traumas emocionais.",
+          "description": "An elderly super mutant with emotional trauma.",
           "origin": "Jacobstown",
           "special": {
             "strength": 9,
@@ -309,50 +309,50 @@
         {
           "id": 28,
           "name": "Sierra Petrovita",
-          "role": "Colecionadora de Nuka-Cola",
-          "description": "Uma obcecada por Nuka-Cola que guia o jogador em uma missão única.",
+          "role": "Nuka-Cola Collector",
+          "description": "A Nuka-Cola fanatic who guides the player on a unique quest.",
           "origin": "Girdershade",
-          "abilities": ["Conhecimento sobre Nuka-Cola"]
+          "abilities": ["Nuka-Cola knowledge"]
         },
         {
           "id": 29,
           "name": "Deacon",
           "role": "Companheiro",
-          "description": "Um espião da Railroad especialista em disfarces e manipulação.",
+          "description": "A Railroad spy skilled in disguise and manipulation.",
           "origin": "Railroad",
-          "abilities": ["Espionagem", "Persuasão"]
+          "abilities": ["Espionagem", "Persuasion"]
         },
         {
           "id": 30,
           "name": "Graham",
-          "role": "Líder espiritual",
-          "description": "Um sobrevivente marcado por fogo que lidera seu povo com sabedoria e força.",
+          "role": "Spiritual leader",
+          "description": "A fire-scarred survivor who leads his people with wisdom and strength.",
           "origin": "Zion Canyon",
-          "abilities": ["Oratória", "Liderança"]
+          "abilities": ["Oratory", "Leadership"]
         },
         {
           "id": 31,
           "name": "Kellogg",
           "role": "Antagonista",
-          "description": "Um mercenário cruel e implacável que trabalha para o Instituto.",
+          "description": "A cruel, ruthless mercenary working for the Institute.",
           "origin": "The Institute",
-          "abilities": ["Combate", "Manipulação"]
+          "abilities": ["Combate", "Manipulation"]
         },
         {
           "id": 32,
           "name": "Colonel Autumn",
           "role": "Antagonista",
-          "description": "Um comandante autoritário da Enclave.",
+          "description": "An authoritarian Enclave commander.",
           "origin": "Raven Rock",
           "abilities": [
-            "Estratégia militar"
+            "Military strategy"
           ]
         },
         {
           "id": 33,
           "name": "Rose of Sharon Cassidy",
           "role": "Companheira",
-          "description": "Uma comerciante carismática e independente, dona da Cassidy Caravans.",
+          "description": "A charismatic, independent trader who owns Cassidy Caravans.",
           "origin": "Mojave Wasteland",
           "special": {
             "strength": 5,
@@ -367,40 +367,40 @@
         {
           "id": 34,
           "name": "Elder McNamara",
-          "role": "Líder",
-          "description": "O líder conservador da Brotherhood of Steel em Hidden Valley.",
+          "role": "Leader",
+          "description": "The conservative leader of the Brotherhood of Steel at Hidden Valley.",
           "origin": "Hidden Valley",
-          "abilities": ["Liderança", "Conhecimento em tecnologia"]
+          "abilities": ["Leadership", "Technical knowledge"]
         },
         {
           "id": 35,
           "name": "Yes Man",
           "role": "Aliado",
-          "description": "Um programa de IA amigável e submisso que auxilia o jogador em Fallout: New Vegas.",
+          "description": "A friendly, obedient AI program that helps the player in Fallout: New Vegas.",
           "origin": "Lucky 38",
-          "abilities": ["Hacking", "Coordenação logística"]
+          "abilities": ["Hacking", "Logistics coordination"]
         },
         {
           "id": 36,
           "name": "Three Dog",
           "role": "DJ",
-          "description": "O animado radialista da Galaxy News Radio em Fallout 3.",
+          "description": "The lively Galaxy News Radio DJ in Fallout 3.",
           "origin": "Capital Wasteland",
-          "abilities": ["Oratória", "Inspirar rebeldes"]
+          "abilities": ["Oratory", "Inspirar rebeldes"]
         },
         {
           "id": 37,
           "name": "Moira Brown",
           "role": "Comerciante",
-          "description": "A excêntrica comerciante e autora do *Wasteland Survival Guide*.",
+          "description": "The eccentric trader and author of the *Wasteland Survival Guide*.",
           "origin": "Megaton",
-          "abilities": ["Ciência", "Construção"]
+          "abilities": ["Science", "Construction"]
         },
         {
           "id": 38,
           "name": "Red",
-          "role": "Médica",
-          "description": "Uma médica prisioneira de supermutantes resgatada em Big Town.",
+          "role": "Doctor",
+          "description": "A doctor held prisoner by super mutants, rescued at Big Town.",
           "origin": "Big Town",
           "abilities": ["Medicina"]
         },
@@ -408,15 +408,15 @@
           "id": 39,
           "name": "Dr. Li",
           "role": "Cientista",
-          "description": "Uma cientista-chave do Projeto Pureza e ex-membro do Instituto.",
+          "description": "A key Project Purity scientist and former Institute member.",
           "origin": "The Institute",
-          "abilities": ["Ciência avançada"]
+          "abilities": ["Advanced science"]
         },
         {
           "id": 40,
           "name": "Paladin Danse",
           "role": "Companheiro",
-          "description": "Um paladino leal da Brotherhood of Steel com um segredo inesperado.",
+          "description": "A loyal Brotherhood of Steel paladin with an unexpected secret.",
           "origin": "Boston",
           "special": {
             "strength": 8,
@@ -432,23 +432,23 @@
           "id": 41,
           "name": "Stanley",
           "role": "Engenheiro",
-          "description": "Um engenheiro amigável do Vault 101.",
+          "description": "A friendly Vault 101 engineer.",
           "origin": "Vault 101",
-          "abilities": ["Manutenção de equipamentos"]
+          "abilities": ["Equipment maintenance"]
         },
         {
           "id": 42,
           "name": "Eulogy Jones",
-          "role": "Comerciante de escravos",
-          "description": "O cruel líder dos comerciantes de escravos em Paradise Falls.",
+          "role": "Slaver",
+          "description": "The cruel leader of the slavers at Paradise Falls.",
           "origin": "Capital Wasteland",
-          "abilities": ["Persuasão", "Liderança em rede ilegal"]
+          "abilities": ["Persuasion", "Running an illegal network"]
         },
         {
           "id": 43,
           "name": "Sarah Lyons",
           "role": "Soldada",
-          "description": "Filha de Elder Lyons e comandante dos Leões da Irmandade.",
+          "description": "Elder Lyons's daughter and commander of Lyons' Pride.",
           "origin": "Capital Wasteland",
           "special": {
             "strength": 6,
@@ -464,55 +464,55 @@
           "id": 44,
           "name": "Benny",
           "role": "Antagonista",
-          "description": "Um gângster traiçoeiro que tenta controlar New Vegas.",
+          "description": "A treacherous gangster trying to take over New Vegas.",
           "origin": "The Tops Casino",
-          "abilities": ["Manipulação", "Combate"]
+          "abilities": ["Manipulation", "Combate"]
         },
         {
           "id": 45,
           "name": "Elder Arthur Maxson",
-          "role": "Líder",
-          "description": "O carismático líder da Irmandade em Fallout 4.",
+          "role": "Leader",
+          "description": "The charismatic leader of the Brotherhood in Fallout 4.",
           "origin": "Boston",
-          "abilities": ["Liderança", "Estratégia militar"]
+          "abilities": ["Leadership", "Military strategy"]
         },
         {
           "id": 46,
           "name": "Lorenzo Cabot",
           "role": "Antagonista",
-          "description": "Um homem com poderes anômalos devido a um artefato alienígena.",
+          "description": "A man with strange powers caused by an alien artefact.",
           "origin": "Parsons State Insane Asylum",
-          "abilities": ["Manipulação psíquica"]
+          "abilities": ["Psychic manipulation"]
         },
         {
           "id": 47,
           "name": "Codsworth",
           "role": "Companheiro",
-          "description": "Um robô doméstico leal com habilidades de combate e assistência.",
+          "description": "A loyal household robot with combat and support skills.",
           "origin": "Sanctuary Hills",
-          "abilities": ["Combate", "Assistência doméstica"]
+          "abilities": ["Combate", "Household assistance"]
         },
         {
           "id": 48,
           "name": "Charon",
-          "role": "Mercenário",
-          "description": "Um ghoul letal e silencioso que segue ordens à risca.",
+          "role": "Mercenary",
+          "description": "A deadly, silent ghoul who follows orders to the letter.",
           "origin": "Underworld",
-          "abilities": ["Combate corpo a corpo", "Discrição"]
+          "abilities": ["Combate corpo a corpo", "Stealth"]
         },
         {
           "id": 49,
           "name": "Desdemona",
-          "role": "Líder",
-          "description": "A líder dedicada da Railroad, focada em libertar synths.",
+          "role": "Leader",
+          "description": "The dedicated leader of the Railroad, focused on freeing synths.",
           "origin": "The Railroad",
-          "abilities": ["Liderança", "Estratégia"]
+          "abilities": ["Leadership", "Strategy"]
         },
         {
           "id": 50,
           "name": "Elder Thelda",
           "role": "Curandeira",
-          "description": "Uma anciã conhecida por habilidades curativas em Vault City.",
+          "description": "An elder known for her healing skills in Vault City.",
           "origin": "Vault City",
           "abilities": ["Medicina", "Herbologia"]
         }
@@ -523,47 +523,47 @@
       {
         "id": 1,
         "name": "Vault 101",
-        "description": "Um vault subterrâneo criado pela Vault-Tec para proteger os moradores da guerra nuclear.",
+        "description": "An underground vault built by Vault-Tec to protect its residents from nuclear war.",
         "region": "Capital Wasteland",
-        "inhabitants": ["Moradores do Vault", "Overseer"],
+        "inhabitants": ["Vault residents", "Overseer"],
         "factions": ["Vault-Tec"]
       },
       {
         "id": 2,
         "name": "Diamond City",
-        "description": "Uma cidade movimentada construída dentro do estádio de baseball Fenway Park.",
+        "description": "A busy town built inside Fenway Park baseball stadium.",
         "region": "Commonwealth",
-        "inhabitants": ["Mercadores", "Cidadãos", "Guards"],
+        "inhabitants": ["Mercadores", "Citizens", "Guards"],
         "factions": ["Minutemen"]
       },
       {
         "id": 3,
         "name": "Megaton",
-        "description": "Uma cidade construída ao redor de uma bomba nuclear não detonada.",
+        "description": "A town built around an unexploded atomic bomb.",
         "region": "Capital Wasteland",
         "inhabitants": ["Lucas Simms", "Gob", "Moirra Brown"],
-        "factions": ["Cidadãos Locais"]
+        "factions": ["Local Citizens"]
       },
       {
         "id": 4,
         "name": "Rivet City",
-        "description": "Uma cidade flutuante localizada em um porta-aviões abandonado.",
+        "description": "A floating town on an abandoned aircraft carrier.",
         "region": "Capital Wasteland",
         "inhabitants": ["Dr. Li", "Harkness", "Bannon"],
-        "factions": ["Cidadãos de Rivet City"]
+        "factions": ["Rivet City citizens"]
       },
       {
         "id": 5,
         "name": "Goodneighbor",
-        "description": "Uma comunidade onde todos são aceitos, incluindo ghouls e refugiados.",
+        "description": "A community where everyone is welcome, including ghouls and refugees.",
         "region": "Commonwealth",
-        "inhabitants": ["Hancock", "Daisy", "Cleópatra"],
-        "factions": ["Cidadãos de Goodneighbor"]
+        "inhabitants": ["Hancock", "Daisy", "Cleopatra"],
+        "factions": ["Goodneighbor citizens"]
       },
       {
         "id": 6,
         "name": "The Strip",
-        "description": "O coração de New Vegas, um distrito de cassinos brilhantes e decadência.",
+        "description": "The heart of New Vegas, a district of glittering casinos and decadence.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Sr. House", "Benny", "Cassinos"],
         "factions": ["The Chairmen", "Omertas", "White Glove Society"]
@@ -571,7 +571,7 @@
       {
         "id": 7,
         "name": "Freeside",
-        "description": "Uma área fora de The Strip, conhecida por suas ruas perigosas e disputas entre gangues.",
+        "description": "An area outside The Strip, known for its dangerous streets and gang fights.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Rei", "Rotface", "Old Ben"],
         "factions": ["The Kings"]
@@ -579,7 +579,7 @@
       {
         "id": 8,
         "name": "Boulder City",
-        "description": "Uma cidade devastada pela guerra entre a NCR e a Legião de César.",
+        "description": "A town devastated by the war between the NCR and Caesar's Legion.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Soldados NCR", "Moradores"],
         "factions": ["NCR"]
@@ -587,7 +587,7 @@
       {
         "id": 9,
         "name": "Shady Sands",
-        "description": "A capital da New California Republic, um símbolo de reconstrução.",
+        "description": "The capital of the New California Republic, a symbol of rebuilding.",
         "region": "Core Region",
         "inhabitants": ["Tandi", "Aradesh"],
         "factions": ["NCR"]
@@ -595,15 +595,15 @@
       {
         "id": 10,
         "name": "Junktown",
-        "description": "Uma cidade fundada em um ferro-velho, conhecida por sua economia baseada em sucata.",
+        "description": "A town founded in a junkyard, known for its scrap-based economy.",
         "region": "Core Region",
         "inhabitants": ["Killian Darkwater", "Doc Morbid"],
-        "factions": ["Cidadãos de Junktown"]
+        "factions": ["Junktown citizens"]
       },
       {
         "id": 11,
         "name": "Necropolis",
-        "description": "Uma cidade ocupada principalmente por ghouls, resultado de radiação extrema.",
+        "description": "A town populated mostly by ghouls, the result of extreme radiation.",
         "region": "Core Region",
         "inhabitants": ["Ghouls"],
         "factions": ["Ghouls Selvagens"]
@@ -611,63 +611,63 @@
       {
         "id": 12,
         "name": "San Francisco",
-        "description": "Uma cidade que serve como ponto de encontro para várias facções, incluindo os Shi.",
+        "description": "A town that serves as a meeting point for several factions, including the Shi.",
         "region": "Core Region",
-        "inhabitants": ["Shi", "Redes de Drogas Locais"],
+        "inhabitants": ["Shi", "Local drug networks"],
         "factions": ["Shi", "Brotherhood of Steel"]
       },
       {
         "id": 13,
         "name": "Arroyo",
-        "description": "Uma pequena vila fundada pelo Vault Dweller original.",
+        "description": "A small village founded by the original Vault Dweller.",
         "region": "Northern California",
         "inhabitants": ["Chieftain", "Moradores"],
-        "factions": ["Cidadãos de Arroyo"]
+        "factions": ["Arroyo citizens"]
       },
       {
         "id": 14,
         "name": "New Reno",
-        "description": "Conhecida como a cidade do pecado no deserto, cheia de gangues e casinos.",
+        "description": "Known as the desert's city of sin, full of gangs and casinos.",
         "region": "Northern Nevada",
-        "inhabitants": ["Família Mordino", "Família Wright", "Família Bishop"],
+        "inhabitants": ["Mordino Family", "Wright Family", "Bishop Family"],
         "factions": ["New Reno Families"]
       },
       {
         "id": 15,
         "name": "Big MT (Big Mountain)",
-        "description": "Uma instalação científica abandonada repleta de experimentos malucos.",
+        "description": "An abandoned research facility full of crazy experiments.",
         "region": "Mojave Wasteland",
-        "inhabitants": ["Think Tank", "Robo-escorpiões"],
+        "inhabitants": ["Think Tank", "Robo-scorpions"],
         "factions": ["Cientistas Think Tank"]
       },
       {
         "id": 16,
         "name": "Nuka-World",
-        "description": "Um parque de diversões abandonado que foi tomado por facções hostis.",
+        "description": "An abandoned theme park taken over by hostile factions.",
         "region": "Commonwealth",
         "inhabitants": ["Raiders", "Nuka-World Gang Leaders"],
-        "factions": ["Raiders de Nuka-World"]
+        "factions": ["Nuka-World Raiders"]
       },
       {
         "id": 17,
         "name": "The Capital Wasteland",
-        "description": "A vasta região ao redor de Washington D.C., marcada por ruínas e perigos.",
+        "description": "The vast region around Washington D.C., full of ruins and dangers.",
         "region": "Capital Wasteland",
         "inhabitants": ["Sobreviventes", "Mutantes"],
-        "factions": ["Cidadãos locais"]
+        "factions": ["Local citizens"]
       },
       {
         "id": 18,
         "name": "Black Mountain",
-        "description": "Uma antiga estação de rádio, agora habitada por supermutantes.",
+        "description": "An old radio station, now home to super mutants.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Supermutantes", "Tabitha"],
-        "factions": ["Supermutantes de Black Mountain"]
+        "factions": ["Black Mountain super mutants"]
       },
       {
         "id": 19,
         "name": "Repconn Test Site",
-        "description": "Um local de testes de foguetes que se tornou um refúgio para ghouls.",
+        "description": "A rocket test site that became a refuge for ghouls.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Ghouls", "Repconn Scientists"],
         "factions": ["Ghouls Reclusos"]
@@ -675,15 +675,15 @@
       {
         "id": 20,
         "name": "The Pitt",
-        "description": "Uma cidade industrial devastada e controlada por raiders.",
+        "description": "A ruined industrial town controlled by raiders.",
         "region": "Appalachia",
         "inhabitants": ["Slaves", "Raiders"],
-        "factions": ["Raiders de The Pitt"]
+        "factions": ["The Pitt Raiders"]
       },
       {
         "id": 21,
         "name": "Vault 108",
-        "description": "Um vault habitado por clones do Dr. Lesko, com uma experiência de controle mental falha.",
+        "description": "A vault inhabited by clones of Dr. Lesko, after a failed mind-control experiment.",
         "region": "Capital Wasteland",
         "inhabitants": ["Clones", "Dr. Lesko"],
         "factions": ["Vault-Tec"]
@@ -691,15 +691,15 @@
       {
         "id": 22,
         "name": "Fortification Hill",
-        "description": "Uma montanha estratégica controlada pela Legião de César.",
+        "description": "A strategic mountain controlled by Caesar's Legion.",
         "region": "Mojave Wasteland",
-        "inhabitants": ["Legionários", "César"],
-        "factions": ["Legião de César"]
+        "inhabitants": ["Legionaries", "Caesar"],
+        "factions": ["Caesar's Legion"]
       },
       {
         "id": 23,
         "name": "The Commonwealth Institute of Technology",
-        "description": "Um antigo instituto de pesquisa que contém segredos e robôs hostis.",
+        "description": "An old research institute holding secrets and hostile robots.",
         "region": "Commonwealth",
         "inhabitants": ["Assaultrons", "Protectrons"],
         "factions": ["Institute"]
@@ -707,15 +707,15 @@
       {
         "id": 24,
         "name": "C.A.M.P.",
-        "description": "Áreas de sobrevivência construídas por jogadores, agora conhecidas por suas construções de abrigos improvisados.",
+        "description": "Survival areas built by players, now known for their makeshift shelters.",
         "region": "Various",
         "inhabitants": ["Sobreviventes", "Jogadores"],
-        "factions": ["Cidadãos locais"]
+        "factions": ["Local citizens"]
       },
       {
         "id": 25,
         "name": "Sierra Madre",
-        "description": "Um cassino que esconde muitos segredos e uma cidade fantasma cheia de riquezas e perigos.",
+        "description": "A casino hiding many secrets, and a ghost town full of riches and dangers.",
         "region": "Mojave Wasteland",
         "inhabitants": ["The Ghost People", "Elijah"],
         "factions": ["The Sierra Madre"]
@@ -723,15 +723,15 @@
       {
         "id": 26,
         "name": "Little Lamplight",
-        "description": "Uma cidade formada e governada por crianças, com pouca interação com adultos.",
+        "description": "A town founded and run by children, with little contact with adults.",
         "region": "Capital Wasteland",
-        "inhabitants": ["Crianças", "Mole Rat"],
-        "factions": ["Cidadãos de Little Lamplight"]
+        "inhabitants": ["Children", "Mole Rat"],
+        "factions": ["Little Lamplight citizens"]
       },
       {
         "id": 27,
         "name": "The Institute",
-        "description": "Uma organização científica secreta responsável por criar androides e manipular genética.",
+        "description": "A secret scientific organisation that builds androids and manipulates genetics.",
         "region": "Commonwealth",
         "inhabitants": ["Synths", "Dr. Virgil"],
         "factions": ["Institute"]
@@ -739,15 +739,15 @@
       {
         "id": 28,
         "name": "Rochester",
-        "description": "Uma cidade que caiu sob o controle de raiders e infestada por radiação.",
+        "description": "A town that fell under raider control and is riddled with radiation.",
         "region": "Appalachia",
         "inhabitants": ["Raiders", "Sobreviventes"],
-        "factions": ["Raiders de Rochester"]
+        "factions": ["Rochester Raiders"]
       },
       {
         "id": 29,
         "name": "The Mojave Outpost",
-        "description": "A principal base de operações da NCR no deserto Mojave.",
+        "description": "The NCR's main base of operations in the Mojave Desert.",
         "region": "Mojave Wasteland",
         "inhabitants": ["NCR Troopers", "Rangers"],
         "factions": ["New California Republic"]
@@ -755,23 +755,23 @@
       {
         "id": 30,
         "name": "The Great Divide",
-        "description": "Uma região devastada pelo conflito, com desfiladeiros perigosos e raiders armados.",
+        "description": "A region devastated by conflict, with dangerous canyons and armed raiders.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Raiders", "Civis Mortos"],
-        "factions": ["Raiders do Grande Divide"]
+        "factions": ["Divide Raiders"]
       },
       {
         "id": 31,
         "name": "Fort 80",
-        "description": "Uma instalação militar construída para proteger os sobreviventes, agora infestada por mutantes.",
+        "description": "A military facility built to protect survivors, now overrun by mutants.",
         "region": "Capital Wasteland",
         "inhabitants": ["Supermutantes", "Ghouls"],
-        "factions": ["Cidadãos de Fort 80"]
+        "factions": ["Fort 80 citizens"]
       },
       {
         "id": 32,
         "name": "The Brotherhood Bunker",
-        "description": "Uma base secreta da Irmandade do Ferro, cheia de tecnologia avançada e soldados bem treinados.",
+        "description": "A secret Brotherhood base full of advanced technology and well-trained soldiers.",
         "region": "Commonwealth",
         "inhabitants": ["Paladin Danse", "Brotherhood Soldiers"],
         "factions": ["Brotherhood of Steel"]
@@ -779,31 +779,31 @@
       {
         "id": 33,
         "name": "Mount Charleston",
-        "description": "Uma montanha isolada no deserto que guarda segredos e um passado sombrio.",
+        "description": "An isolated mountain in the desert that hides secrets and a dark past.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Desert Rangers", "Exploradores"],
-        "factions": ["Rangers de Mount Charleston"]
+        "factions": ["Mount Charleston Rangers"]
       },
       {
         "id": 34,
         "name": "Bison Steve Hotel",
-        "description": "Um antigo hotel em ruínas, agora ocupado por gangues e saqueadores.",
+        "description": "An old ruined hotel, now occupied by gangs and looters.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Raider Gang", "Saqueadores"],
-        "factions": ["Gangues do Bison Steve"]
+        "factions": ["Bison Steve gangs"]
       },
       {
         "id": 35,
         "name": "Echo Lake",
-        "description": "Um pequeno lago que esconde mistérios, com uma cidade vizinha marcada por experiências químicas.",
+        "description": "A small lake hiding mysteries, next to a town scarred by chemical experiments.",
         "region": "Northern Nevada",
         "inhabitants": ["Cientistas Locais", "Radscorpions"],
-        "factions": ["Cientistas de Echo Lake"]
+        "factions": ["Echo Lake scientists"]
       },
       {
         "id": 36,
         "name": "Vault 11",
-        "description": "Um vault com uma história sombria, onde os moradores foram forçados a cometer sacrifícios humanos para evitar a destruição.",
+        "description": "A vault with a dark history, whose residents were forced to make human sacrifices to avoid destruction.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Vault Dwellers", "Security Guards"],
         "factions": ["Vault-Tec"]
@@ -811,7 +811,7 @@
       {
         "id": 37,
         "name": "Lonesome Road",
-        "description": "Uma estrada isolada marcada por ruínas e antigos conflitos, onde segredos do passado são revelados.",
+        "description": "An isolated road lined with ruins and old conflicts, where secrets of the past come to light.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Survivors", "Radscorpions"],
         "factions": ["Courier", "The Divide"]
@@ -819,23 +819,23 @@
       {
         "id": 38,
         "name": "Quincy",
-        "description": "Uma cidade que foi destruída após um ataque da facção Raiders, agora um ponto de caça para saqueadores.",
+        "description": "A town destroyed by a raider attack, now a hunting ground for looters.",
         "region": "Commonwealth",
         "inhabitants": ["Raiders", "Survivors"],
-        "factions": ["Raiders de Quincy"]
+        "factions": ["Quincy Raiders"]
       },
       {
         "id": 39,
         "name": "The Sink",
-        "description": "Uma instalação de manutenção, abandonada mas equipada com tecnologia avançada para limpar e manter a segurança.",
+        "description": "An abandoned maintenance facility, still equipped with advanced technology for cleaning and security.",
         "region": "Big MT",
         "inhabitants": ["Sinks", "Mister Hands"],
-        "factions": ["Cientistas de Big MT"]
+        "factions": ["Big MT scientists"]
       },
       {
         "id": 40,
         "name": "Jacobstown",
-        "description": "Uma comunidade de ghouls e supermutantes que buscam um refúgio longe dos conflitos.",
+        "description": "A community of ghouls and super mutants looking for a refuge far from the fighting.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Supermutantes", "Ghouls"],
         "factions": ["Jacobstown"]
@@ -843,7 +843,7 @@
       {
         "id": 41,
         "name": "The Strip (Old World Blues)",
-        "description": "A antiga zona de cassinos de New Vegas antes de sua decadência total, repleta de história e aventuras.",
+        "description": "New Vegas's old casino district before its complete decline, full of history and adventure.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Casino Workers", "Securitron"],
         "factions": ["The Chairmen", "Omertas"]
@@ -851,23 +851,23 @@
       {
         "id": 42,
         "name": "Pittsburgh",
-        "description": "Uma cidade devastada pela guerra, onde a Steel Brotherhood se esconde, lutando contra a Legião de César.",
+        "description": "A war-torn town where the Brotherhood of Steel hides while fighting Caesar's Legion.",
         "region": "Appalachia",
         "inhabitants": ["Supermutantes", "Steel Brotherhood"],
-        "factions": ["Steel Brotherhood", "Legião de César"]
+        "factions": ["Steel Brotherhood", "Caesar's Legion"]
       },
       {
         "id": 43,
         "name": "The Gator Claws Lair",
-        "description": "Uma caverna escondida no pântano, infestada por criaturas reptilianas mutantes chamadas Gator Claws.",
+        "description": "A hidden swamp cave infested with mutant reptiles called Gator Claws.",
         "region": "Commonwealth",
         "inhabitants": ["Gator Claws", "Survivors"],
-        "factions": ["Monstros da Caverna"]
+        "factions": ["Cave monsters"]
       },
       {
         "id": 44,
         "name": "Mount Rushmore",
-        "description": "O famoso monumento transformado em uma fortaleza pela NCR, protegendo a região das forças inimigas.",
+        "description": "The famous monument turned into a fortress by the NCR, protecting the region from enemy forces.",
         "region": "Northern States",
         "inhabitants": ["NCR Troopers", "Mutantes"],
         "factions": ["New California Republic"]
@@ -875,7 +875,7 @@
       {
         "id": 45,
         "name": "Vault 22",
-        "description": "Um vault onde experimentos biológicos resultaram em um desastre, liberando criaturas mutantes e plantas carnívoras.",
+        "description": "A vault where biological experiments ended in disaster, releasing mutant creatures and carnivorous plants.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Vault Dwellers", "Ghouls"],
         "factions": ["Vault-Tec"]
@@ -883,15 +883,15 @@
       {
         "id": 46,
         "name": "The Mojave Dry Lake",
-        "description": "Uma vasta planície de deserto, um local isolado que foi palco de batalhas antigas e agora é um ponto de passagem perigoso.",
+        "description": "A vast desert plain, an isolated place that saw old battles and is now a dangerous crossing.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Scorpions", "Raiders"],
-        "factions": ["Cidadãos locais"]
+        "factions": ["Local citizens"]
       },
       {
         "id": 47,
         "name": "The Nellis Air Force Base",
-        "description": "Uma base militar agora controlada pelos Boomers, um grupo de sobreviventes que usa a tecnologia militar antiga.",
+        "description": "A military base now controlled by the Boomers, a group of survivors who use old military technology.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Boomers", "Pilots"],
         "factions": ["Boomers"]
@@ -899,7 +899,7 @@
       {
         "id": 48,
         "name": "Tartarus",
-        "description": "Uma prisão abandonada e cheia de ex-condenados mutantes e radiação, onde poucos se atrevem a entrar.",
+        "description": "An abandoned prison full of mutant ex-convicts and radiation, where few dare to enter.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Prisoners", "Mutants"],
         "factions": ["Ex-prisioneiros"]
@@ -907,18 +907,18 @@
       {
         "id": 49,
         "name": "Twilight Ridge",
-        "description": "Uma região montanhosa cheia de cavernas e ruínas, que abriga tribos hostis e antigos mistérios.",
+        "description": "A mountainous region full of caves and ruins, home to hostile tribes and old mysteries.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Raiders", "Tribes"],
-        "factions": ["Raiders de Twilight"]
+        "factions": ["Twilight Raiders"]
       },
       {
         "id": 50,
         "name": "The Crater",
-        "description": "Uma vasta cratera criada por um bombardeio nuclear, agora um refúgio para mutantes e radscorpions.",
+        "description": "A huge crater left by a nuclear strike, now a refuge for mutants and radscorpions.",
         "region": "Mojave Wasteland",
         "inhabitants": ["Mutantes", "Radscorpions"],
-        "factions": ["Mutantes da Cratera"]
+        "factions": ["Crater mutants"]
       }
     ],
 
@@ -927,15 +927,15 @@
         "id": 1,
         "name": "Pip-Boy 3000",
         "type": "Equipamento",
-        "description": "Um computador portátil usado pelos moradores do Vault para navegar e acessar informações.",
+        "description": "A wrist-mounted computer used by vault dwellers to navigate and access information.",
         "rarity": "Comum",
-        "uses": ["Interface do jogador", "Mapas", "Rádio"]
+        "uses": ["Player interface", "Mapas", "Radio"]
       },
       {
         "id": 2,
         "name": "Fat Man",
         "type": "Arma",
-        "description": "Um lançador portátil de ogivas nucleares em miniatura.",
+        "description": "A portable launcher for mini nuclear warheads.",
         "rarity": "Raro",
         "damage": 750,
         "ammoType": "Mini Nuke"
@@ -944,16 +944,16 @@
         "id": 3,
         "name": "Power Armor",
         "type": "Armadura",
-        "description": "Uma poderosa armadura mecânica que oferece proteção superior contra danos e radiação.",
+        "description": "A powerful mechanical armour that gives superior protection against damage and radiation.",
         "rarity": "Raro",
-        "uses": ["Proteção avançada", "Aumento de força", "Resistência à radiação"]
+        "uses": ["Advanced protection", "Strength boost", "Radiation resistance"]
       },
       {
         "id": 4,
         "name": "Alien Blaster",
         "type": "Arma",
-        "description": "Uma arma extraterrestre extremamente poderosa e difícil de encontrar.",
-        "rarity": "Único",
+        "description": "An extremely powerful alien weapon that is hard to find.",
+        "rarity": "Unique",
         "damage": 75,
         "ammoType": "Alien Power Cell"
       },
@@ -961,15 +961,15 @@
         "id": 5,
         "name": "Stealth Boy",
         "type": "Dispositivo",
-        "description": "Um dispositivo portátil que permite ao usuário ficar temporariamente invisível.",
+        "description": "A portable device that makes the user temporarily invisible.",
         "rarity": "Incomum",
-        "uses": ["Invisibilidade temporária", "Furtividade"]
+        "uses": ["Temporary invisibility", "Furtividade"]
       },
       {
         "id": 6,
         "name": "Nuka-Cola Quantum",
-        "type": "Consumível",
-        "description": "Uma variante rara do famoso refrigerante Nuka-Cola, que restaura energia e causa efeitos especiais.",
+        "type": "Consumable",
+        "description": "A rare variant of the famous Nuka-Cola soda that restores energy and has special effects.",
         "rarity": "Raro",
         "uses": ["Restaurar HP", "Aumentar energia temporariamente"]
       },
@@ -977,15 +977,15 @@
         "id": 7,
         "name": "G.E.C.K. (Garden of Eden Creation Kit)",
         "type": "Dispositivo",
-        "description": "Um dispositivo avançado criado pela Vault-Tec para reconstruir ecossistemas após a guerra nuclear.",
-        "rarity": "Único",
-        "uses": ["Revivificação do ecossistema", "Construção de assentamentos"]
+        "description": "An advanced device made by Vault-Tec to rebuild ecosystems after the nuclear war.",
+        "rarity": "Unique",
+        "uses": ["Ecosystem revival", "Settlement building"]
       },
       {
         "id": 8,
         "name": "Laser Rifle",
         "type": "Arma",
-        "description": "Uma arma de energia popular entre os habitantes do Wasteland.",
+        "description": "An energy weapon popular among Wasteland dwellers.",
         "rarity": "Comum",
         "damage": 35,
         "ammoType": "Microfusion Cell"
@@ -994,7 +994,7 @@
         "id": 9,
         "name": "Plasma Rifle",
         "type": "Arma",
-        "description": "Uma arma avançada que dispara projéteis de plasma altamente energéticos.",
+        "description": "An advanced weapon that fires high-energy plasma bolts.",
         "rarity": "Incomum",
         "damage": 45,
         "ammoType": "Microfusion Cell"
@@ -1002,67 +1002,67 @@
       {
         "id": 10,
         "name": "Mini Nuke",
-        "type": "Munição",
-        "description": "Ogivas nucleares em miniatura usadas como munição para o Fat Man.",
+        "type": "Ammunition",
+        "description": "Mini nuclear warheads used as ammunition for the Fat Man.",
         "rarity": "Raro",
-        "uses": ["Munição para Fat Man", "Explosões devastadoras"]
+        "uses": ["Fat Man ammunition", "Devastating explosions"]
       },
       {
         "id": 11,
         "name": "Bobblehead",
-        "type": "Colecionável",
-        "description": "Estatuetas colecionáveis que aumentam permanentemente uma habilidade ou atributo do jogador.",
-        "rarity": "Único",
-        "uses": ["Aumentar atributos", "Decoração"]
+        "type": "Collectible",
+        "description": "Collectible figurines that permanently raise one of the player's skills or attributes.",
+        "rarity": "Unique",
+        "uses": ["Aumentar atributos", "Decoration"]
       },
       {
         "id": 12,
         "name": "Cryolator",
         "type": "Arma",
-        "description": "Uma arma experimental que dispara projéteis de gelo.",
-        "rarity": "Único",
+        "description": "An experimental weapon that fires ice projectiles.",
+        "rarity": "Unique",
         "damage": 40,
         "ammoType": "Cryo Cell"
       },
       {
         "id": 13,
         "name": "RadAway",
-        "type": "Consumível",
-        "description": "Um medicamento que reduz os níveis de radiação no corpo do usuário.",
+        "type": "Consumable",
+        "description": "A medicine that lowers radiation levels in the user's body.",
         "rarity": "Comum",
-        "uses": ["Reduzir radiação", "Restaurar saúde"]
+        "uses": ["Reduce radiation", "Restore health"]
       },
       {
         "id": 14,
         "name": "Rad-X",
-        "type": "Consumível",
-        "description": "Uma droga que aumenta a resistência à radiação temporariamente.",
+        "type": "Consumable",
+        "description": "A drug that temporarily raises radiation resistance.",
         "rarity": "Comum",
-        "uses": ["Resistência à radiação temporária"]
+        "uses": ["Temporary radiation resistance"]
       },
         {
           "id": 15,
           "name": "Pulse Grenade",
           "type": "Explosivo",
-          "description": "Uma granada projetada para desativar robôs e armaduras de energia.",
+          "description": "A grenade designed to disable robots and power armour.",
           "rarity": "Incomum",
           "damage": 150,
-          "uses": ["Desativar robôs", "Dano contra armaduras de energia"]
+          "uses": ["Disable robots", "Damage against power armour"]
         },
         {
           "id": 16,
           "name": "Bottlecap Mine",
           "type": "Explosivo",
-          "description": "Uma mina artesanal que utiliza tampas de garrafa para aumentar o impacto da explosão.",
+          "description": "A homemade mine that uses bottle caps to increase the blast.",
           "rarity": "Raro",
           "damage": 250,
-          "uses": ["Armadilhas", "Explosões de grande alcance"]
+          "uses": ["Armadilhas", "Wide-range explosions"]
         },
         {
           "id": 17,
           "name": "Shishkebab",
           "type": "Arma Corpo-a-Corpo",
-          "description": "Uma espada modificada que emite chamas para causar dano adicional.",
+          "description": "A modified sword that gives off flames for extra damage.",
           "rarity": "Raro",
           "damage": 45,
           "uses": ["Combate corpo-a-corpo", "Queimar inimigos"]
@@ -1071,43 +1071,43 @@
           "id": 18,
           "name": "Railway Rifle",
           "type": "Arma",
-          "description": "Uma arma improvisada que dispara pregos de trilho com incrível força.",
+          "description": "An improvised weapon that fires railroad spikes with incredible force.",
           "rarity": "Incomum",
           "damage": 75,
           "ammoType": "Rail Spike",
-          "uses": ["Projéteis improvisados", "Dano a inimigos blindados"]
+          "uses": ["Improvised projectiles", "Dano a inimigos blindados"]
         },
         {
           "id": 19,
           "name": "Tesla Cannon",
-          "type": "Arma de Energia",
-          "description": "Um canhão de energia que dispara raios de eletricidade concentrada.",
-          "rarity": "Único",
+          "type": "Energy Weapon",
+          "description": "An energy cannon that fires bolts of concentrated electricity.",
+          "rarity": "Unique",
           "damage": 120,
           "ammoType": "Electron Charge Pack"
         },
         {
           "id": 20,
           "name": "Holotape",
-          "type": "Colecionável",
-          "description": "Discos de áudio e vídeo usados para armazenar dados importantes ou mensagens.",
+          "type": "Collectible",
+          "description": "Audio and video tapes used to store important data or messages.",
           "rarity": "Comum",
-          "uses": ["História do jogo", "Informações importantes"]
+          "uses": ["Game story", "Important information"]
         },
         {
           "id": 21,
           "name": "Plasma Grenade",
           "type": "Explosivo",
-          "description": "Uma granada avançada que explode em uma rajada de energia de plasma.",
+          "description": "An advanced grenade that explodes in a burst of plasma energy.",
           "rarity": "Incomum",
           "damage": 200,
-          "uses": ["Explosões de plasma", "Dano em larga escala"]
+          "uses": ["Plasma explosions", "Large-scale damage"]
         },
         {
           "id": 22,
           "name": "Combat Shotgun",
           "type": "Arma",
-          "description": "Uma espingarda de combate eficiente para combates de curta distância.",
+          "description": "An effective combat shotgun for close-range fights.",
           "rarity": "Comum",
           "damage": 65,
           "ammoType": "12 Gauge Shell"
@@ -1115,16 +1115,16 @@
         {
           "id": 23,
           "name": "Nuka-World Ticket",
-          "type": "Colecionável",
-          "description": "Um bilhete antigo para o parque de diversões Nuka-World.",
+          "type": "Collectible",
+          "description": "An old ticket to the Nuka-World theme park.",
           "rarity": "Raro",
-          "uses": ["Acessar o parque", "Item de coleção"]
+          "uses": ["Acessar o parque", "Collectible item"]
         },
         {
           "id": 24,
           "name": "Fusion Core",
-          "type": "Consumível",
-          "description": "Uma unidade de energia necessária para operar armaduras de energia.",
+          "type": "Consumable",
+          "description": "A power unit needed to run power armour.",
           "rarity": "Incomum",
           "uses": ["Operar Power Armors", "Gerar energia"]
         },
@@ -1132,7 +1132,7 @@
           "id": 25,
           "name": "Gauss Rifle",
           "type": "Arma",
-          "description": "Uma arma de precisão que usa eletromagnetismo para disparar projéteis com extrema força.",
+          "description": "A precision weapon that uses electromagnetism to fire projectiles with extreme force.",
           "rarity": "Raro",
           "damage": 110,
           "ammoType": "2mm EC"
@@ -1141,7 +1141,7 @@
           "id": 26,
           "name": "Super Sledge",
           "type": "Arma Corpo-a-Corpo",
-          "description": "Um martelo pesado equipado com propulsor para causar golpes devastadores.",
+          "description": "A heavy rocket-powered hammer that delivers devastating blows.",
           "rarity": "Raro",
           "damage": 80,
           "uses": ["Combate corpo-a-corpo", "Dano devastador"]
@@ -1149,45 +1149,45 @@
         {
           "id": 27,
           "name": "Doctor's Bag",
-          "type": "Consumível",
-          "description": "Um kit médico que restaura membros mutilados e reduz os efeitos de radiação.",
+          "type": "Consumable",
+          "description": "A medical kit that heals crippled limbs and reduces radiation effects.",
           "rarity": "Incomum",
-          "uses": ["Restaurar saúde", "Tratar membros feridos"]
+          "uses": ["Restore health", "Tratar membros feridos"]
         },
         {
           "id": 28,
           "name": "Flamer",
           "type": "Arma",
-          "description": "Um lança-chamas que dispara rajadas de fogo para causar dano contínuo.",
+          "description": "A flamethrower that fires bursts of flame for continuous damage.",
           "rarity": "Incomum",
           "damage": 40,
           "ammoType": "Flamer Fuel",
-          "uses": ["Ataques incendiários", "Destruição em larga escala"]
+          "uses": ["Incendiary attacks", "Large-scale destruction"]
         },
         {
           "id": 29,
           "name": "Sierra Madre Casino Chip",
-          "type": "Colecionável",
-          "description": "Fichas exclusivas do Sierra Madre Casino, usadas como moeda dentro do local.",
-          "rarity": "Único",
-          "uses": ["Trocar por itens", "História do jogo"]
+          "type": "Collectible",
+          "description": "Sierra Madre Casino chips, used as currency inside the casino.",
+          "rarity": "Unique",
+          "uses": ["Trocar por itens", "Game story"]
         },
         {
           "id": 30,
           "name": "Vault-Tec Lunchbox",
-          "type": "Colecionável",
-          "description": "Uma lancheira promocional da Vault-Tec, usada para guardar suprimentos ou como item colecionável.",
+          "type": "Collectible",
+          "description": "A promotional Vault-Tec lunchbox, used to store supplies or as a collectible.",
           "rarity": "Comum",
           "uses": [
             "Armazenar itens",
-            "Decoração"
+            "Decoration"
           ]
         },
         {
           "id": 31,
           "name": "Deathclaw Gauntlet",
           "type": "Arma Corpo-a-Corpo",
-          "description": "Uma arma improvisada feita com garras de Deathclaw, causando danos massivos em ataques corpo-a-corpo.",
+          "description": "An improvised weapon made from Deathclaw claws that deals massive melee damage.",
           "rarity": "Raro",
           "damage": 60,
           "uses": ["Combate corpo-a-corpo", "Ataques devastadores"]
@@ -1195,33 +1195,33 @@
         {
           "id": 32,
           "name": "Alien Epoxy",
-          "type": "Consumível",
-          "description": "Um item raro usado para reparar armas sem precisar de peças sobressalentes.",
-          "rarity": "Único",
-          "uses": ["Reparar armas", "Manutenção rápida"]
+          "type": "Consumable",
+          "description": "A rare item used to repair weapons without spare parts.",
+          "rarity": "Unique",
+          "uses": ["Reparar armas", "Quick maintenance"]
         },
         {
           "id": 33,
           "name": "Chinese Stealth Armor",
           "type": "Armadura",
-          "description": "Uma armadura tática que fornece camuflagem ativa para o usuário.",
+          "description": "Tactical armour that gives the wearer active camouflage.",
           "rarity": "Incomum",
           "defense": 20,
-          "uses": ["Furtividade", "Proteção moderada"]
+          "uses": ["Furtividade", "Moderate protection"]
         },
         {
           "id": 34,
           "name": "Mentats",
-          "type": "Consumível",
-          "description": "Uma droga que aumenta temporariamente as habilidades cognitivas e de percepção.",
+          "type": "Consumable",
+          "description": "A drug that temporarily boosts cognitive and perception skills.",
           "rarity": "Comum",
-          "uses": ["Aumentar inteligência", "Melhorar percepção"]
+          "uses": ["Increase intelligence", "Improve perception"]
         },
         {
           "id": 35,
           "name": "Junk Jet",
           "type": "Arma",
-          "description": "Uma arma experimental que dispara lixo como munição.",
+          "description": "An experimental weapon that fires junk as ammunition.",
           "rarity": "Incomum",
           "damage": 40,
           "uses": ["Disparar itens comuns", "Reciclagem criativa"]
@@ -1229,8 +1229,8 @@
         {
           "id": 36,
           "name": "Pip-Boy Holotape Game",
-          "type": "Colecionável",
-          "description": "Um minijogo encontrado no mundo do Fallout, jogável no Pip-Boy.",
+          "type": "Collectible",
+          "description": "A minigame found in the Fallout world, playable on the Pip-Boy.",
           "rarity": "Comum",
           "uses": ["Entretenimento", "Colecionismo"]
         },
@@ -1238,7 +1238,7 @@
           "id": 37,
           "name": "Bozar",
           "type": "Arma",
-          "description": "Uma metralhadora pesada e altamente precisa.",
+          "description": "A heavy, highly accurate machine gun.",
           "rarity": "Raro",
           "damage": 90,
           "ammoType": "5.56mm Round"
@@ -1246,50 +1246,50 @@
         {
           "id": 38,
           "name": "Turbo",
-          "type": "Consumível",
-          "description": "Uma droga que desacelera o tempo temporariamente, permitindo reações rápidas em combate.",
+          "type": "Consumable",
+          "description": "A drug that temporarily slows time, allowing quick reactions in combat.",
           "rarity": "Incomum",
-          "uses": ["Desacelerar o tempo", "Melhorar reflexos"]
+          "uses": ["Slow down time", "Melhorar reflexos"]
         },
         {
           "id": 39,
           "name": "Wasteland Survival Guide",
           "type": "Livro",
-          "description": "Um guia que aumenta permanentemente certas habilidades de sobrevivência.",
+          "description": "A guide that permanently improves certain survival skills.",
           "rarity": "Incomum",
-          "uses": ["Aprimorar habilidades", "Item de coleção"]
+          "uses": ["Aprimorar habilidades", "Collectible item"]
         },
         {
           "id": 40,
           "name": "Vertibird Signal Grenade",
           "type": "Explosivo",
-          "description": "Uma granada que chama um Vertibird para extrair ou apoiar o jogador.",
+          "description": "A grenade that calls in a Vertibird to extract or support the player.",
           "rarity": "Incomum",
-          "uses": ["Suporte aéreo", "Evacuação rápida"]
+          "uses": ["Air support", "Quick evacuation"]
         },
         {
           "id": 41,
           "name": "Psycho",
-          "type": "Consumível",
-          "description": "Uma droga que aumenta temporariamente a força e resistência em combate.",
+          "type": "Consumable",
+          "description": "A drug that temporarily increases strength and endurance in combat.",
           "rarity": "Comum",
-          "uses": ["Melhorar desempenho em combate", "Aumentar força"]
+          "uses": ["Improve combat performance", "Increase strength"]
         },
         {
           "id": 42,
           "name": "Fisto!",
           "type": "Arma Corpo-a-Corpo",
-          "description": "Uma luva de combate motorizada para ataques de alto impacto.",
+          "description": "A powered combat glove for high-impact attacks.",
           "rarity": "Raro",
           "damage": 65,
-          "uses": ["Combate corpo-a-corpo", "Dano de impacto"]
+          "uses": ["Combate corpo-a-corpo", "Impact damage"]
         },
         {
           "id": 43,
           "name": "Pulse Gun",
-          "type": "Arma de Energia",
-          "description": "Uma pistola que dispara pulsos eletromagnéticos para desativar robôs e eletrônicos.",
-          "rarity": "Único",
+          "type": "Energy Weapon",
+          "description": "A pistol that fires electromagnetic pulses to disable robots and electronics.",
+          "rarity": "Unique",
           "damage": 100,
           "ammoType": "Energy Cell"
         },
@@ -1297,7 +1297,7 @@
           "id": 44,
           "name": "Missile Launcher",
           "type": "Arma",
-          "description": "Uma arma pesada que dispara mísseis para causar dano em larga escala.",
+          "description": "A heavy weapon that fires missiles for large-scale damage.",
           "rarity": "Incomum",
           "damage": 150,
           "ammoType": "Missile"
@@ -1306,41 +1306,41 @@
           "id": 45,
           "name": "Assaultron Circuit Board",
           "type": "Componente",
-          "description": "Parte de um robô Assaultron, usada para criar ou consertar tecnologia avançada.",
+          "description": "A part from an Assaultron robot, used to build or repair advanced technology.",
           "rarity": "Raro",
-          "uses": ["Construção de robôs", "Peça de reparo"]
+          "uses": ["Robot building", "Repair part"]
         },
         {
           "id": 46,
           "name": "Beer",
-          "type": "Consumível",
-          "description": "Uma garrafa de cerveja que reduz temporariamente inteligência, mas aumenta carisma.",
+          "type": "Consumable",
+          "description": "A bottle of beer that temporarily lowers intelligence but raises charisma.",
           "rarity": "Comum",
-          "uses": ["Socialização", "Relaxamento"]
+          "uses": ["Socialising", "Relaxamento"]
         },
         {
           "id": 47,
           "name": "Pre-War Money",
-          "type": "Colecionável",
-          "description": "Notas de dinheiro de antes da guerra, usadas como material ou item de coleção.",
+          "type": "Collectible",
+          "description": "Pre-war banknotes, used as material or as a collectible.",
           "rarity": "Comum",
-          "uses": ["Comércio", "Decoração"]
+          "uses": ["Trade", "Decoration"]
         },
         {
           "id": 48,
           "name": "Ripper",
           "type": "Arma Corpo-a-Corpo",
-          "description": "Uma serra elétrica portátil que causa danos contínuos em combate corpo-a-corpo.",
+          "description": "A portable chainsaw that deals continuous melee damage.",
           "rarity": "Incomum",
           "damage": 50,
-          "uses": ["Combate corpo-a-corpo", "Dano contínuo"]
+          "uses": ["Combate corpo-a-corpo", "Continuous damage"]
         },
         {
           "id": 49,
           "name": "Firelance",
-          "type": "Arma de Energia",
-          "description": "Uma versão alienígena do Alien Blaster, com dano incendiário.",
-          "rarity": "Único",
+          "type": "Energy Weapon",
+          "description": "An alien version of the Alien Blaster with incendiary damage.",
+          "rarity": "Unique",
           "damage": 85,
           "ammoType": "Alien Power Cell"
         },
@@ -1348,9 +1348,9 @@
           "id": 50,
           "name": "Vault Jumpsuit",
           "type": "Roupa",
-          "description": "O uniforme padrão usado pelos moradores dos Vaults.",
+          "description": "The standard uniform worn by vault dwellers.",
           "rarity": "Comum",
-          "uses": ["Proteção leve", "Identificação de Vault"]
+          "uses": ["Light protection", "Vault identification"]
         }
     ]
   }

@@ -11,7 +11,7 @@ try {
     $stmt = $pdo->query("SELECT * FROM adivinhanumero ORDER BY id_jogo asc");
     $jogos = $stmt->fetchAll(PDO::FETCH_ASSOC);
 } catch (PDOException $e) {
-    die("Erro ao buscar registros: " . htmlspecialchars($e->getMessage()));
+    die("Error fetching records: " . htmlspecialchars($e->getMessage()));
 }
 
 if (isset($_GET['remover_id'])) {
@@ -22,7 +22,7 @@ if (isset($_GET['remover_id'])) {
         header("Location: " . $_SERVER['PHP_SELF']);
         exit;
     } catch (PDOException $e) {
-        echo "Erro ao remover registro: " . htmlspecialchars($e->getMessage());
+        echo "Error removing record: " . htmlspecialchars($e->getMessage());
     }
 }
 ?>
@@ -133,18 +133,18 @@ if (isset($_GET['remover_id'])) {
                 <li class="nav__item dropdown">
                     <a href="hub_aplicacoes.html" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Aplicações</span>
+                        <span>Apps</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="adivinhanum.php">Adivinha numero</a></li>
                         <li><a href="calculadora.html">Calculadora</a></li>
                         <li><a href="conversormoedas.php">Converosor Moedas</a></li>
                         <li><a href="contador_final.php">Contador Final</a></li>
-                        <li><a href="jogoforca.php">Jogo Forca</a></li>
-                        <li><a href="jogodosdados.php">Jogo Dados</a></li>
-                        <li><a href="php/maquinadoselos.php">Maquina dos selos</a></li>
+                        <li><a href="jogoforca.php">Hangman</a></li>
+                        <li><a href="jogodosdados.php">Dice Game</a></li>
+                        <li><a href="php/maquinadoselos.php">Seal Machine</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a> </li>
-                        <li><a href="pesquisa_personagem.php">Central de Informações</a> </li>
+                        <li><a href="pesquisa_personagem.php">Information Center</a> </li>
                     </ul>
                 </li>
 
@@ -164,8 +164,8 @@ if (isset($_GET['remover_id'])) {
                         <li><a href="loginesignin.php">Login</a></li>
                         <li><a href="loginesignin.php">Sign in</a></li>
                         <li><a href="queixas.php">Queixas</a></li>
-                        <li><a href="localizacao.html">Localização</a></li>
-                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="localizacao.html">Location</a></li>
+                        <li><a href="noticias.html">News</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a></li>
                     </ul>
                 </li>
@@ -198,17 +198,17 @@ if (isset($_GET['remover_id'])) {
 </header>
 
 <main class="modular">
-    <h1>Histórico de Jogos</h1>
+    <h1>Game History</h1>
     <table id="jogosTable">
         <thead>
         <tr>
             <th>ID</th>
-            <th>Nome do Jogador</th>
-            <th>Número Escolhido</th>
-            <th>Número Correto</th>
+            <th>Player Name</th>
+            <th>Chosen Number</th>
+            <th>Correct Number</th>
             <th>Tentativas</th>
             <?php if ($_SESSION['cargo'] == 'admin'): ?>
-                <th>Ações</th>
+                <th>Actions</th>
             <?php endif; ?>
         </tr>
         </thead>
@@ -226,7 +226,7 @@ if (isset($_GET['remover_id'])) {
                             <button>Remover</button>
                         </a>
                         <a href="editar_jogo.php?id=<?= $jogo['id_jogo'] ?>">
-                            <button>Editar</button>
+                            <button>Edit</button>
                         </a>
                     </td>
                 <?php endif; ?>
@@ -235,7 +235,7 @@ if (isset($_GET['remover_id'])) {
         </tbody>
     </table>
     <p style="color: transparent">gognqjrjerrrnfjrffjffjrrnfrjfrnfr</p>
-    <a href="adivinhanum.php"><button>Voltar ao Jogo</button></a>
+    <a href="adivinhanum.php"><button>Back to the Game</button></a>
 </main>
 
 <footer style="margin-top: 80px">
@@ -260,13 +260,13 @@ if (isset($_GET['remover_id'])) {
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -274,7 +274,7 @@ if (isset($_GET['remover_id'])) {
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

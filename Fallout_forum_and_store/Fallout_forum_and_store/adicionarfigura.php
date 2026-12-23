@@ -9,12 +9,12 @@ try {
         $preco = filter_input(INPUT_POST, 'preco', FILTER_VALIDATE_FLOAT);
 
         if (!$nome || !$descricao || !$caminho || !$preco) {
-            echo "Por favor, preencha todos os campos obrigatórios corretamente!";
+            echo "Please fill in all required fields correctly!";
             exit;
         }
 
         if ($preco <= 0) {
-            echo "O preço deve ser um valor maior que zero.";
+            echo "The price must be greater than zero.";
             exit;
         }
 
@@ -31,12 +31,12 @@ try {
 
             $allowed_types = ['jpg', 'jpeg', 'png', 'gif'];
             if (!in_array($imageFileType, $allowed_types)) {
-                die("Formato de imagem não permitido. Apenas JPG, JPEG, PNG e GIF são aceites.");
+                die("Image format not allowed. Only JPG, JPEG, PNG and GIF are accepted.");
             }
 
             $check = getimagesize($_FILES['imagem']['tmp_name']);
             if ($check === false) {
-                die("O arquivo enviado não é uma imagem válida.");
+                die("The uploaded file is not a valid image.");
             }
 
             if (move_uploaded_file($_FILES['imagem']['tmp_name'], $target_file)) {
@@ -50,22 +50,22 @@ try {
                 $stmt->bindParam(':imagem', $target_file);
 
                 if ($stmt->execute()) {
-                    echo "Item inserido com sucesso!";
+                    echo "Item added successfully!";
                     header('Location: sucesso6.php');
                 } else {
-                    echo "Erro ao inserir item no banco de dados.";
+                    echo "Error adding the item to the database.";
                 }
             } else {
-                echo "Erro ao fazer upload da imagem. Tente novamente.";
+                echo "Error uploading the image. Please try again.";
             }
         } else {
-            echo "Por favor, envie uma imagem válida.";
+            echo "Please upload a valid image.";
         }
     }
 } catch (PDOException $e) {
-    echo "Erro no banco de dados: " . $e->getMessage();
+    echo "Database error: " . $e->getMessage();
 } catch (Exception $e) {
-    echo "Erro inesperado: " . $e->getMessage();
+    echo "Unexpected error: " . $e->getMessage();
 }
 ?>
 
@@ -167,25 +167,25 @@ try {
 </head>
 <body>
 <div class="container">
-    <h2>Adicionar Nova Figura</h2>
+    <h2>Add New Figure</h2>
     <form action="adicionarfigura.php" method="post" enctype="multipart/form-data">
-        <label for="nome">Nome do Item:</label>
+        <label for="nome">Item Name:</label>
         <input type="text" name="nome" id="nome" required>
 
-        <label for="descricao">Descrição:</label>
+        <label for="descricao">Description:</label>
         <textarea name="descricao" id="descricao" required></textarea>
 
-        <label for="caminho">Caminho do Produto (URL):</label>
+        <label for="caminho">Product Path (URL):</label>
         <input type="text" name="caminho" id="caminho" required>
 
-        <label for="preco">Preço (€):</label>
+        <label for="preco">Price (€):</label>
         <input type="number" step="0.01" name="preco" id="preco" required>
 
-        <label for="imagem">Imagem do Produto:</label>
+        <label for="imagem">Product Image:</label>
         <input type="file" name="imagem" id="imagem" accept="image/*" required>
 
-        <button type="submit">Adicionar Item</button>
-        <button type="button" class="cancel-button" onclick="window.location.href='figuras.php';">Voltar à Loja</button>
+        <button type="submit">Add Item</button>
+        <button type="button" class="cancel-button" onclick="window.location.href='figuras.php';">Back to Store</button>
     </form>
 </div>
 </body>

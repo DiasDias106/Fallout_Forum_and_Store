@@ -55,9 +55,9 @@
 </head>
 <body>
 <div class="container">
-    <h1>✅ Sucesso!</h1>
-    <p>Item criado com sucesso com Sucesso</p>
-    <a href="loja_index.html"><button class="button">Voltar à Página Inicial</button></a>
+    <h1>✅ Success!</h1>
+    <p>Item created successfully</p>
+    <a href="loja_index.html"><button class="button">Back to the Home Page</button></a>
 </div>
 </body>
 </html>

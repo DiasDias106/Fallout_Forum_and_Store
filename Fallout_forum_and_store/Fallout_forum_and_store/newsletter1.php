@@ -15,153 +15,153 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['enviar_newsletter'])) 
             $mail->isSMTP();
             $mail->Host = 'smtp.gmail.com';
             $mail->SMTPAuth = true;
-            $mail->Username = //introduza aqui o seu email
-            $mail->Password = // introduza aqui a sua pass de aplicação
+            $mail->Username = //enter your email here
+            $mail->Password = // enter your app password here
             $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
             $mail->Port = 587;
             $mail->CharSet = 'UTF-8';
             $mail->Encoding = 'base64';
 
 
-            $mail->setFrom('seuemail@gmail.com', 'Wasteland News');
+            $mail->setFrom('youremail@example.com', 'Wasteland News');
             $mail->addAddress($email);
 
             $mail->isHTML(true);
-            $mail->Subject = '🌟 Atomic Shop News - Edição de Março 2025';
+            $mail->Subject = '🌟 Atomic Shop News - March 2025 Edition';
             $mail->Body = nl2br('
-Data: Março de 2025
+Date: March 2025
 
-Olá, Sobreviventes do Wasteland! 👋
+Hello, Wasteland Survivors! 👋
 
-Sejam bem-vindos à Atomic Shop News, onde trazemos todas as novidades e promoções sobre nossa loja dedicada a Jogos, Figuras e Itens Colecionáveis inspirados no universo Fallout. Prepare-se para encontrar a coleção perfeita para expandir seu acervo e enriquecer sua experiência no apocalipse nuclear.
+Welcome to Atomic Shop News, where we bring you all the news and deals from our store dedicated to Games, Figures and Collectibles inspired by the Fallout universe. Get ready to find the perfect pieces to grow your collection and enrich your experience of the nuclear apocalypse.
 
-🔥 <b>Ofertas Imperdíveis de Março</b><br>
-Este mês, nossa loja está com descontos incríveis para você garantir seus itens favoritos da série Fallout. Se você é fã de colecionáveis ou está em busca de novos jogos, temos ofertas para todos!<br><br>
+🔥 <b>March Deals You Can&#39;t Miss</b><br>
+This month our store has amazing discounts on your favourite Fallout items. Whether you love collectibles or are looking for new games, we have deals for everyone!<br><br>
 
-<b>Desconto de 30% em todos os Jogos Fallout!</b><br>
-Não perca a chance de adquirir seu jogo favorito da franquia Fallout com preços super acessíveis. Fallout 4 e Fallout 76 com preços especiais!<br><br>
+<b>30% off all Fallout Games!</b><br>
+Don&#39;t miss the chance to get your favourite Fallout game at great prices. Fallout 4 and Fallout 76 at special prices!<br><br>
 
-<b>Colecionáveis Exclusivos - Desconto de 25%!</b><br>
-Aumente sua coleção com figuras incríveis do Fallout 76, Vault Boy e muito mais, com 25% de desconto nesta edição limitada.<br><br>
+<b>Exclusive Collectibles - 25% Off!</b><br>
+Grow your collection with amazing Fallout 76 and Vault Boy figures and much more, with 25% off in this limited edition.<br><br>
 
-<b>Pacote de Figuras Fallout - Compre 2 e ganhe 1 grátis!</b><br>
-Adquira figuras exclusivas dos seus personagens favoritos de Fallout e ganhe uma surpresa grátis!<br><br>
+<b>Fallout Figure Bundle - Buy 2, Get 1 Free!</b><br>
+Get exclusive figures of your favourite Fallout characters and receive a free surprise!<br><br>
 
-🛍️ <b>Novos Produtos na Atomic Shop</b><br>
-Este mês, nossa loja recebeu novos itens colecionáveis e edições especiais de jogos para deixar sua coleção ainda mais completa. Confira alguns dos lançamentos imperdíveis!<br><br>
+🛍️ <b>New Products at the Atomic Shop</b><br>
+This month our store received new collectibles and special game editions to make your collection even more complete. Check out some of the must-have releases!<br><br>
 
 - <b>Figura Fallout 4 - Power Armor</b><br>
-- <b>Figura Vault Boy - Edição Limitada</b><br>
-- <b>Jogos Fallout - Edição GOTY (Game of the Year)</b><br><br>
+- <b>Vault Boy Figure - Limited Edition</b><br>
+- <b>Fallout Games - GOTY (Game of the Year) Edition</b><br><br>
 
-🌍 <b>Itens de Coleção Exclusivos</b><br>
-A Atomic Shop tem o prazer de trazer itens raros e exclusivos para os verdadeiros fãs de Fallout. Não deixe de conferir as peças mais disputadas da nossa loja:<br><br>
+🌍 <b>Exclusive Collectibles</b><br>
+The Atomic Shop is proud to bring rare, exclusive items to true Fallout fans. Be sure to check out the most sought-after pieces in our store:<br><br>
 
-- <b>Vault Tec - Mochila de Coleção</b><br>
-- <b>Miniaturas Fallout 76 - Coleção Completa</b><br>
-- <b>Posters e Arte Fallout - Edição Limitada</b><br><br>
+- <b>Vault-Tec - Collector&#39;s Backpack</b><br>
+- <b>Fallout 76 Miniatures - Complete Collection</b><br>
+- <b>Fallout Posters and Art - Limited Edition</b><br><br>
 
-💥 <b>Fique de Olho nas Promoções Relâmpago!</b><br>
-Fique atento às promoções relâmpago que ocorrem regularmente na Atomic Shop. Itens limitados e descontos exclusivos, disponíveis por tempo limitado. Não perca a chance de conseguir um item raro a preços reduzidos!<br><br>
+💥 <b>Watch Out for Flash Sales!</b><br>
+Keep an eye out for the regular flash sales at the Atomic Shop. Limited items and exclusive discounts, for a limited time only. Don&#39;t miss the chance to get a rare item at a reduced price!<br><br>
 
-⚡ <b>Participe da Comunidade e Ganhe Prêmios!</b><br>
-Participe da nossa comunidade e ganhe prêmios exclusivos da Atomic Shop! Compartilhe fotos da sua coleção, seus jogos ou suas figuras e use a hashtag <b>#AtomicShopFallout</b> nas redes sociais para concorrer a brindes!<br><br>
+⚡ <b>Join the Community and Win Prizes!</b><br>
+Join our community and win exclusive Atomic Shop prizes! Share photos of your collection, games or figures and use the hashtag <b>#AtomicShopFallout</b> on social media for a chance to win giveaways!<br><br>
 
-🔮 <b>Não Perca as Nossas Ofertas!</b><br>
-Visite nossa loja online e aproveite os preços especiais da Atomic Shop! Não se esqueça de assinar nossa newsletter para receber todas as novidades diretamente no seu e-mail e nunca perder uma promoção.<br><br>
+🔮 <b>Don&#39;t Miss Our Deals!</b><br>
+Visit our online store and enjoy the Atomic Shop&#39;s special prices! Don&#39;t forget to subscribe to our newsletter to get all the news straight to your inbox and never miss a deal.<br><br>
 
-<b>Assine agora e ganhe 10% de desconto no seu primeiro pedido!</b><br><br>
+<b>Subscribe now and get 10% off your first order!</b><br><br>
 
-💬 <b>Conecte-se com a Atomic Shop:</b><br>
-Temos orgulho de fazer parte da sua jornada no universo Fallout! Acompanhe-nos nas redes sociais e fique por dentro de todas as novidades:<br><br>
+💬 <b>Connect with the Atomic Shop:</b><br>
+We are proud to be part of your journey through the Fallout universe! Follow us on social media and stay up to date with all the news:<br><br>
 
 - <b>Facebook:</b> @AtomicShopOfficial<br>
 - <b>Instagram:</b> @AtomicShopFallout<br>
 - <b>Twitter:</b> @AtomicShopVault<br><br>
 
 Equipe Atomic Shop<br>
-<b>Sua loja oficial de Jogos, Figuras e Itens Colecionáveis Fallout!</b><br><br>
+<b>Your official store for Fallout Games, Figures and Collectibles!</b><br><br>
 
-💥 <b>Conecte-se com a Comunidade:</b><br>
-Compartilhe suas compras e construções com a hashtag <b>#AtomicShopAdventures</b> e mostre ao mundo como você está aproveitando os itens exclusivos da Atomic Shop!<br><br>
+💥 <b>Connect with the Community:</b><br>
+Share your purchases and builds with the hashtag <b>#AtomicShopAdventures</b> and show the world how you are enjoying your exclusive Atomic Shop items!<br><br>
 
 <b>Equipe Atomic Shop</b><br>
-<b>O Futuro do Wasteland está na sua Mão! 🛒</b><br>
+<b>The Future of the Wasteland Is in Your Hands! 🛒</b><br>
 ');
             $mail->AltBody = nl2br('
-Data: Março de 2025
+Date: March 2025
 
-Olá, Sobreviventes do Wasteland! 👋
+Hello, Wasteland Survivors! 👋
 
-Sejam bem-vindos à Atomic Shop News, onde trazemos todas as novidades e promoções sobre nossa loja dedicada a Jogos, Figuras e Itens Colecionáveis inspirados no universo Fallout. Prepare-se para encontrar a coleção perfeita para expandir seu acervo e enriquecer sua experiência no apocalipse nuclear.
+Welcome to Atomic Shop News, where we bring you all the news and deals from our store dedicated to Games, Figures and Collectibles inspired by the Fallout universe. Get ready to find the perfect pieces to grow your collection and enrich your experience of the nuclear apocalypse.
 
-🔥 <b>Ofertas Imperdíveis de Março</b><br>
-Este mês, nossa loja está com descontos incríveis para você garantir seus itens favoritos da série Fallout. Se você é fã de colecionáveis ou está em busca de novos jogos, temos ofertas para todos!<br><br>
+🔥 <b>March Deals You Can&#39;t Miss</b><br>
+This month our store has amazing discounts on your favourite Fallout items. Whether you love collectibles or are looking for new games, we have deals for everyone!<br><br>
 
-<b>Desconto de 30% em todos os Jogos Fallout!</b><br>
-Não perca a chance de adquirir seu jogo favorito da franquia Fallout com preços super acessíveis. Fallout 4 e Fallout 76 com preços especiais!<br><br>
+<b>30% off all Fallout Games!</b><br>
+Don&#39;t miss the chance to get your favourite Fallout game at great prices. Fallout 4 and Fallout 76 at special prices!<br><br>
 
-<b>Colecionáveis Exclusivos - Desconto de 25%!</b><br>
-Aumente sua coleção com figuras incríveis do Fallout 76, Vault Boy e muito mais, com 25% de desconto nesta edição limitada.<br><br>
+<b>Exclusive Collectibles - 25% Off!</b><br>
+Grow your collection with amazing Fallout 76 and Vault Boy figures and much more, with 25% off in this limited edition.<br><br>
 
-<b>Pacote de Figuras Fallout - Compre 2 e ganhe 1 grátis!</b><br>
-Adquira figuras exclusivas dos seus personagens favoritos de Fallout e ganhe uma surpresa grátis!<br><br>
+<b>Fallout Figure Bundle - Buy 2, Get 1 Free!</b><br>
+Get exclusive figures of your favourite Fallout characters and receive a free surprise!<br><br>
 
-🛍️ <b>Novos Produtos na Atomic Shop</b><br>
-Este mês, nossa loja recebeu novos itens colecionáveis e edições especiais de jogos para deixar sua coleção ainda mais completa. Confira alguns dos lançamentos imperdíveis!<br><br>
+🛍️ <b>New Products at the Atomic Shop</b><br>
+This month our store received new collectibles and special game editions to make your collection even more complete. Check out some of the must-have releases!<br><br>
 
 - <b>Figura Fallout 4 - Power Armor</b><br>
-- <b>Figura Vault Boy - Edição Limitada</b><br>
-- <b>Jogos Fallout - Edição GOTY (Game of the Year)</b><br><br>
+- <b>Vault Boy Figure - Limited Edition</b><br>
+- <b>Fallout Games - GOTY (Game of the Year) Edition</b><br><br>
 
-🌍 <b>Itens de Coleção Exclusivos</b><br>
-A Atomic Shop tem o prazer de trazer itens raros e exclusivos para os verdadeiros fãs de Fallout. Não deixe de conferir as peças mais disputadas da nossa loja:<br><br>
+🌍 <b>Exclusive Collectibles</b><br>
+The Atomic Shop is proud to bring rare, exclusive items to true Fallout fans. Be sure to check out the most sought-after pieces in our store:<br><br>
 
-- <b>Vault Tec - Mochila de Coleção</b><br>
-- <b>Miniaturas Fallout 76 - Coleção Completa</b><br>
-- <b>Posters e Arte Fallout - Edição Limitada</b><br><br>
+- <b>Vault-Tec - Collector&#39;s Backpack</b><br>
+- <b>Fallout 76 Miniatures - Complete Collection</b><br>
+- <b>Fallout Posters and Art - Limited Edition</b><br><br>
 
-💥 <b>Fique de Olho nas Promoções Relâmpago!</b><br>
-Fique atento às promoções relâmpago que ocorrem regularmente na Atomic Shop. Itens limitados e descontos exclusivos, disponíveis por tempo limitado. Não perca a chance de conseguir um item raro a preços reduzidos!<br><br>
+💥 <b>Watch Out for Flash Sales!</b><br>
+Keep an eye out for the regular flash sales at the Atomic Shop. Limited items and exclusive discounts, for a limited time only. Don&#39;t miss the chance to get a rare item at a reduced price!<br><br>
 
-⚡ <b>Participe da Comunidade e Ganhe Prêmios!</b><br>
-Participe da nossa comunidade e ganhe prêmios exclusivos da Atomic Shop! Compartilhe fotos da sua coleção, seus jogos ou suas figuras e use a hashtag <b>#AtomicShopFallout</b> nas redes sociais para concorrer a brindes!<br><br>
+⚡ <b>Join the Community and Win Prizes!</b><br>
+Join our community and win exclusive Atomic Shop prizes! Share photos of your collection, games or figures and use the hashtag <b>#AtomicShopFallout</b> on social media for a chance to win giveaways!<br><br>
 
-🔮 <b>Não Perca as Nossas Ofertas!</b><br>
-Visite nossa loja online e aproveite os preços especiais da Atomic Shop! Não se esqueça de assinar nossa newsletter para receber todas as novidades diretamente no seu e-mail e nunca perder uma promoção.<br><br>
+🔮 <b>Don&#39;t Miss Our Deals!</b><br>
+Visit our online store and enjoy the Atomic Shop&#39;s special prices! Don&#39;t forget to subscribe to our newsletter to get all the news straight to your inbox and never miss a deal.<br><br>
 
-<b>Assine agora e ganhe 10% de desconto no seu primeiro pedido!</b><br><br>
+<b>Subscribe now and get 10% off your first order!</b><br><br>
 
-💬 <b>Conecte-se com a Atomic Shop:</b><br>
-Temos orgulho de fazer parte da sua jornada no universo Fallout! Acompanhe-nos nas redes sociais e fique por dentro de todas as novidades:<br><br>
+💬 <b>Connect with the Atomic Shop:</b><br>
+We are proud to be part of your journey through the Fallout universe! Follow us on social media and stay up to date with all the news:<br><br>
 
 - <b>Facebook:</b> @AtomicShopOfficial<br>
 - <b>Instagram:</b> @AtomicShopFallout<br>
 - <b>Twitter:</b> @AtomicShopVault<br><br>
 
 Equipe Atomic Shop<br>
-<b>Sua loja oficial de Jogos, Figuras e Itens Colecionáveis Fallout!</b><br><br>
+<b>Your official store for Fallout Games, Figures and Collectibles!</b><br><br>
 
-💥 <b>Conecte-se com a Comunidade:</b><br>
-Compartilhe suas compras e construções com a hashtag <b>#AtomicShopAdventures</b> e mostre ao mundo como você está aproveitando os itens exclusivos da Atomic Shop!<br><br>
+💥 <b>Connect with the Community:</b><br>
+Share your purchases and builds with the hashtag <b>#AtomicShopAdventures</b> and show the world how you are enjoying your exclusive Atomic Shop items!<br><br>
 
 <b>Equipe Atomic Shop</b><br>
-<b>O Futuro do Wasteland está na sua Mão! 🛒</b><br>
+<b>The Future of the Wasteland Is in Your Hands! 🛒</b><br>
 ');
 
             if ($mail->send()) {
-                echo 'Newsletter enviada com sucesso para ' . $email . '!';
+                echo 'Newsletter sent successfully to ' . $email . '!';
                 header('Location: sucesso3.php?email=' . urlencode($email));
             } else {
-                echo 'Erro ao enviar a newsletter. Tente novamente.';
+                echo 'Error sending the newsletter. Please try again.';
                 header('Location: erro3.php');
             }
         } catch (Exception $e) {
-            echo "Erro ao enviar o e-mail. Erro: {$mail->ErrorInfo}";
+            echo "Error sending the email. Error: {$mail->ErrorInfo}";
             header('Location: erro3.php');
         }
     } else {
-        echo "Por favor, insira um e-mail válido.";
+        echo "Please enter a valid email.";
         header('Location: erro3.php');
     }
 }

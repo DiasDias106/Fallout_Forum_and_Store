@@ -1,5 +1,5 @@
 <?php
-$email = $_GET['email'] ?? 'seu email';
+$email = $_GET['email'] ?? 'your email';
 ?>
 <!DOCTYPE html>
 <html lang="pt">
@@ -57,9 +57,9 @@ $email = $_GET['email'] ?? 'seu email';
 </head>
 <body>
 <div class="container">
-    <h1>✅ Sucesso!</h1>
-    <p>Email enviado com sucesso para <strong><?php echo htmlspecialchars($email); ?></strong>!</p>
-    <a href="queixas2.php"><button class="button">Voltar á pagina do email</button></a>
+    <h1>✅ Success!</h1>
+    <p>Email sent successfully to <strong><?php echo htmlspecialchars($email); ?></strong>!</p>
+    <a href="queixas2.php"><button class="button">Back to the email page</button></a>
 </div>
 </body>
 </html>

@@ -5,7 +5,7 @@ $error_message = isset($_GET['error']) ? $_GET['error'] : '';
 
 if (isset($_SESSION['id_user']) && !empty($_SESSION['id_user'])) {
     echo '<script type="text/javascript">
-    alert("Já está logado. Não é possível aceder à página de login.");
+    alert("You are already logged in. The login page is not available.");
     window.location.href = "logout1.php";
     </script>';
     exit;
@@ -61,7 +61,7 @@ if (isset($_SESSION['id_user']) && !empty($_SESSION['id_user'])) {
                     <li class="nav__item">
                         <a href="jogos.php" class="nav__link">
                             <i class="ri-arrow-right-up-line"></i>
-                            <span>Jogos</span>
+                            <span>Games</span>
                         </a>
                         <ul class="dropdown-menu">
                             <li><a href="jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -121,7 +121,7 @@ if (isset($_SESSION['id_user']) && !empty($_SESSION['id_user'])) {
                             <li><a href="loginesignin1.php">Login</a></li>
                             <li><a href="loginesignin1.php">Sign in</a></li>
                             <li><a href="queixas2.php">Queixas</a></li>
-                            <li><a href="localizacao2.html">Localização</a></li>
+                            <li><a href="localizacao2.html">Location</a></li>
                             <li><a href="lista_compras.php">Compras</a></li>
                             <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
                         </ul>
@@ -277,13 +277,13 @@ if (isset($_SESSION['id_user']) && !empty($_SESSION['id_user'])) {
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -291,7 +291,7 @@ if (isset($_SESSION['id_user']) && !empty($_SESSION['id_user'])) {
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

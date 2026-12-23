@@ -15,11 +15,11 @@ if ($id_produto) {
         $stmt->execute([$id_produto]);
         $produto = $stmt->fetch(PDO::FETCH_ASSOC);
     } catch (PDOException $e) {
-        echo "Erro ao buscar produto: " . $e->getMessage();
+        echo "Error fetching the product: " . $e->getMessage();
         exit;
     }
 } else {
-    echo "Produto não encontrado.";
+    echo "Product not found.";
     exit;
 }
 
@@ -47,19 +47,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['alterar_produto'])) {
 
         $allowed_types = ['jpg', 'jpeg', 'png', 'gif'];
         if (!in_array($imageFileType, $allowed_types)) {
-            die("Formato de imagem não permitido. Apenas JPG, JPEG, PNG e GIF são aceitos.");
+            die("Image format not allowed. Only JPG, JPEG, PNG and GIF are accepted.");
         }
 
         $check = getimagesize($_FILES['imagem_produto']['tmp_name']);
         if ($check === false) {
-            die("O arquivo enviado não é uma imagem válida.");
+            die("The uploaded file is not a valid image.");
         }
 
         if (move_uploaded_file($_FILES['imagem_produto']['tmp_name'], $target_file)) {
             $novo_nome_imagem = $imagem_nome;
             $caminho_imagem = $target_file;
         } else {
-            echo "Erro ao fazer upload da imagem. Tente novamente.";
+            echo "Error uploading the image. Please try again.";
             exit;
         }
     } else {
@@ -71,10 +71,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['alterar_produto'])) {
         $stmt = $pdo->prepare($sql);
         $stmt->execute([$novo_nome, $nova_quantidade, $novo_preco, $nova_descricao, $caminho_imagem, $id_produto]);
 
-        echo "<script>alert('Produto alterado com sucesso!')</script>";
+        echo "<script>alert('Product updated successfully!')</script>";
         header('Location: sucesso4.php');
     } catch (PDOException $e) {
-        echo "Erro ao atualizar produto: " . $e->getMessage();
+        echo "Error updating the product: " . $e->getMessage();
         header('Location: erro.php');
     }
 }
@@ -180,19 +180,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['alterar_produto'])) {
 
     <form method="POST" enctype="multipart/form-data">
         <div class="form-group">
-            <label for="nome_produto">Nome do Produto</label>
+            <label for="nome_produto">Product Name</label>
             <input type="text" name="nome_produto" id="nome_produto" class="form-control" value="<?php echo htmlspecialchars($produto['nome']); ?>" required>
 
-            <label for="quantidade_produto">Quantidade do Produto</label>
+            <label for="quantidade_produto">Product Quantity</label>
             <input type="number" name="quantidade_produto" id="quantidade_produto" class="form-control" value="<?php echo htmlspecialchars($produto['quantidade']); ?>" required>
 
-            <label for="preco_produto">Preço</label>
+            <label for="preco_produto">Price</label>
             <input type="number" name="preco_produto" id="preco_produto" class="form-control" value="<?php echo htmlspecialchars($produto['preco']); ?>" required>
 
-            <label for="descricao_produto">Descrição do Produto</label>
+            <label for="descricao_produto">Product Description</label>
             <textarea name="descricao_produto" id="descricao_produto" class="form-control" required><?php echo htmlspecialchars($produto['descricao']); ?></textarea>
 
-            <label for="imagem_produto">Imagem do Produto</label>
+            <label for="imagem_produto">Product Image</label>
             <input type="file" name="imagem_produto" id="imagem_produto" class="form-control" accept="image/*">
         </div>
 

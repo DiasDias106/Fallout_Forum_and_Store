@@ -33,10 +33,10 @@ try {
         $imagem_produto = $produto['imagem'];
         $caminho_imagem = "../" . $imagem_produto;
     } else {
-        die("Produto não encontrado.");
+        die("Product not found.");
     }
 } catch (PDOException $e) {
-    die("Erro ao buscar o produto: " . $e->getMessage());
+    die("Error fetching the product: " . $e->getMessage());
 }
 ?>
 <?php
@@ -45,12 +45,12 @@ $id_usuario = $_SESSION['id_user'];
 $nome_comprador = $_SESSION['username'];
 $quantidade_venda = 1;
 
-// Verifica se há quantidade suficiente
+// Check that there is enough stock
 if ($quantidade_produto < $quantidade_venda) {
-echo "<script>alert('Quantidade insuficiente em estoque!');</script>";
+echo "<script>alert('Not enough stock!');</script>";
 } else {
 try {
-// Atualiza a tabela `vendas`
+// Update the `vendas` table
 $sql_venda = "INSERT INTO venda (comprador, produto, preco, id_user)
 VALUES (:comprador, :produto, :preco, :id_user)";
 $stmt_venda = $pdo->prepare($sql_venda);
@@ -66,10 +66,10 @@ $stmt_estoque->bindParam(':quantidade', $quantidade_venda, PDO::PARAM_INT);
 $stmt_estoque->bindParam(':id', $id, PDO::PARAM_INT);
 $stmt_estoque->execute();
 
-    echo "compra efetuada com sucesso!";
+    echo "purchase completed successfully!";
     header("Location: ../sucesso7.php");
 } catch (PDOException $e) {
-die("Erro ao registrar a compra: " . $e->getMessage());
+die("Error recording the purchase: " . $e->getMessage());
 }
 }
 }
@@ -83,7 +83,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['adicionar_carrinho'])
         'quantidade' => 1
     ];
     $_SESSION['carrinho'][] = $item;
-    echo "<script>alert('Produto adicionado ao carrinho!');</script>";
+    echo "<script>alert('Product added to cart!');</script>";
     header('Location: ../sucesso5.php');
 }
 ?>
@@ -98,14 +98,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
         $stmt->bindParam(':id', $id_produto, PDO::PARAM_INT);
 
         if ($stmt->execute()) {
-            echo "<script>alert('Produto removido com sucesso!');</script>";
+            echo "<script>alert('Product removed successfully!');</script>";
             header("Location: ../jogos.php");
             exit;
         } else {
-            echo "<script>alert('Erro ao remover o produto.');</script>";
+            echo "<script>alert('Error removing the product.');</script>";
         }
     } catch (PDOException $e) {
-        die("Erro ao remover produto: " . $e->getMessage());
+        die("Error removing the product: " . $e->getMessage());
     }
 }
 ?>
@@ -147,7 +147,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 <li class="nav__item">
                     <a href="../jogos.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Jogos</span>
+                        <span>Games</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="../jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -207,7 +207,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                         <li><a href="../loginesignin1.php">Login</a></li>
                         <li><a href="../loginesignin1.php">Sign in</a></li>
                         <li><a href="../queixas2.php">Queixas</a></li>
-                        <li><a href="../localizacao2.html">Localização</a></li>
+                        <li><a href="../localizacao2.html">Location</a></li>
                         <li><a href="../lista_compras.php">Compras</a></li>
                         <li><a href="../Descarregaveis1.html">Descarregaveis</a></li>
                     </ul>
@@ -244,7 +244,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
     <div class="letra">
     <div class="product-page">
         <div class="product-images">
-            <img src="<?php echo $caminho_imagem; ?>" height="400px" alt="Imagem do Produto">
+            <img src="<?php echo $caminho_imagem; ?>" height="400px" alt="Product Image">
         </div>
 
         <div class="product-details">
@@ -265,7 +265,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
 
             <form method="post">
                 <div class="btn-group" style="margin-bottom: 20px">
-                    <button type="submit" name="adicionar_carrinho" class="btn">Adicionar ao Carrinho</button>
+                    <button type="submit" name="adicionar_carrinho" class="btn">Add to Cart</button>
                     <button type="submit" name="comprar" class="btn btn-secondary">Comprar Agora</button>
                 </div>
             </form>
@@ -274,7 +274,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
             if (isset($_SESSION['cargo']) && $_SESSION['cargo'] === 'admin') {
                 echo '<form method="post">
             <div class="btn-group">
-                 <a class="btn" style="text-effect: none;color: white;" href="../alterarjogo.php?id_produto=6">Alteração do Produto</a>
+                 <a class="btn" style="text-effect: none;color: white;" href="../alterarjogo.php?id_produto=6">Edit Product</a>
                 <button type="submit" name="eliminar_produto" class="btn btn-secondary">Remover Agora</button>
             </div>
           </form>';
@@ -347,13 +347,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="../sobre.html" class="footer-link">Sobre</a>
+                <a href="../sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="../noticias.html" class="footer-link">Noticias</a>
+                <a href="../noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="../hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="../hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -361,7 +361,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="../jogos.php" class="footer-link">Jogos</a>
+                <a href="../jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="../outros.php" class="footer-link">Items</a>

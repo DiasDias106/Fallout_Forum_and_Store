@@ -14,7 +14,7 @@ function salvarDados(nomeJogador, numeroEscolhido, numeroCorreto, tentativas) {
             console.log(data);
         })
         .catch(error => {
-            console.error('Erro ao salvar dados:', error);
+            console.error('Error saving data:', error);
         });
 }
 let count = 0;
@@ -29,20 +29,20 @@ function jogar() {
     let iframe = document.getElementById("iframeVideo");
     let iframe1 = document.getElementById("iframeVideo1");
     if (!nome || isNaN(num)) {
-        tv.innerHTML = "Por favor, preencha todos os campos corretamente!";
+        tv.innerHTML = "Please fill in all fields correctly!";
         return;
     }
 
     while (count < 5) {
         if (num === numeroescolhido) {
-            tv.innerHTML = `Parabéns ${nome}, você acertou o número!`;
+            tv.innerHTML = `Congratulations ${nome}, you guessed the number!`;
             iframe1.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
             setTimeout(() => {
                 iframe1.contentWindow.postMessage('{"event":"command","func":"unMute","args":""}', '*');
             }, 1000);
             break;
         } else if(num<numeroescolhido) {
-            tv.innerHTML = "Errou o número, tente novamente! ,o numero é maior";
+            tv.innerHTML = "Wrong number, try again! The number is higher";
             count++;
             numeromostra.textContent = num
             numeromostra1.textContent = num;
@@ -55,7 +55,7 @@ function jogar() {
             }, 3000);
             break;
         } else{
-            tv.innerHTML = "Errou o número, tente novamente! ,o numero é menor";
+            tv.innerHTML = "Wrong number, try again! The number is lower";
             count++;
             numeromostra.textContent = num
             numeromostra1.textContent = num;
@@ -71,7 +71,7 @@ function jogar() {
     }
 
     if (count === 5 && num !== numeroescolhido) {
-        tv.innerHTML = `Você perdeu! O número escolhido era: ${numeroescolhido}.`;
+        tv.innerHTML = `You lost! The number was: ${numeroescolhido}.`;
         salvarDados(nome, numeroescolhido, num, count);
     }
 }

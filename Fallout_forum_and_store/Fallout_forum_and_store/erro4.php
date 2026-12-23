@@ -51,9 +51,9 @@
     </style>
 </head>
 <body>
-<h1>❌ Erro ao Enviar</h1>
-<p>Ocorreu ao atualizar o Produto. Tente novamente mais tarde.</p>
-<a href="loja_index.html"><button class="button">Voltar</button></a>
+<h1>❌ Sending Failed</h1>
+<p>An error occurred while updating the product. Please try again later.</p>
+<a href="loja_index.html"><button class="button">Back</button></a>
 </body>
 </html>
 

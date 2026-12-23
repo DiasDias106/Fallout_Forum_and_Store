@@ -116,18 +116,18 @@ if (!isset($_SESSION['id_user'])) {
                 <li class="nav__item dropdown">
                     <a href="hub_aplicacoes.html" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Aplicações</span>
+                        <span>Apps</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="adivinhanum.php">Adivinha numero</a></li>
                         <li><a href="calculadora.html">Calculadora</a></li>
                         <li><a href="conversormoedas.php">Converosor Moedas</a></li>
                         <li><a href="contador_final.php">Contador Final</a></li>
-                        <li><a href="jogoforca.php">Jogo Forca</a></li>
-                        <li><a href="jogodosdados.php">Jogo Dados</a></li>
-                        <li><a href="php/maquinadoselos.php">Maquina dos selos</a></li>
+                        <li><a href="jogoforca.php">Hangman</a></li>
+                        <li><a href="jogodosdados.php">Dice Game</a></li>
+                        <li><a href="php/maquinadoselos.php">Seal Machine</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a> </li>
-                        <li><a href="pesquisa_personagem.php">Central de Informações</a> </li>
+                        <li><a href="pesquisa_personagem.php">Information Center</a> </li>
                     </ul>
                 </li>
 
@@ -147,8 +147,8 @@ if (!isset($_SESSION['id_user'])) {
                         <li><a href="loginesignin.php">Login</a></li>
                         <li><a href="loginesignin.php">Sign in</a></li>
                         <li><a href="queixas.php">Queixas</a></li>
-                        <li><a href="localizacao.html">Localização</a></li>
-                        <li><a href="contactos.html">Contactos</a></li>
+                        <li><a href="localizacao.html">Location</a></li>
+                        <li><a href="contactos.html">Contacts</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a></li>
                     </ul>
                 </li>
@@ -182,14 +182,14 @@ if (!isset($_SESSION['id_user'])) {
 <div class="pres10">
 <div class="conter">
   <h1>Fallout API Selector</h1>
-  <p>Escolha uma categoria e insira um número para descobrir detalhes:</p>
+  <p>Choose a category and enter a number to see the details:</p>
   <label for="category">Escolha a categoria:</label>
   <select id="category">
     <option value="characters">Personagens</option>
     <option value="locations">Locais</option>
     <option value="items">Itens</option>
   </select>
-  <label for="itemId">Insira um Número:</label>
+  <label for="itemId">Enter a Number:</label>
   <input type="number" id="itemId" placeholder="Ex: 1">
   <button class="afi" id="fetchButton">Procurar</button>
   <div id="loading" style="display: none;">Carregando...</div>
@@ -218,13 +218,13 @@ if (!isset($_SESSION['id_user'])) {
         <h3>Forum</h3>
       </li>
       <li>
-        <a href="sobre.html" class="footer-link">Sobre</a>
+        <a href="sobre.html" class="footer-link">About</a>
       </li>
       <li>
-        <a href="noticias.html" class="footer-link">Noticias</a>
+        <a href="noticias.html" class="footer-link">News</a>
       </li>
       <li>
-        <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+        <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
       </li>
     </ul>
     <ul class="footer-list">
@@ -232,7 +232,7 @@ if (!isset($_SESSION['id_user'])) {
         <h3>Loja</h3>
       </li>
       <li>
-        <a href="jogos.php" class="footer-link">Jogos</a>
+        <a href="jogos.php" class="footer-link">Games</a>
       </li>
       <li>
         <a href="outros.php" class="footer-link">Items</a>
@@ -280,8 +280,8 @@ if (!isset($_SESSION['id_user'])) {
       const data = await response.json();
       return data.falloutAPI;
     } catch (error) {
-      console.error("Erro ao buscar os dados:", error);
-      resultDiv.innerHTML = '<p style="color: red;">Erro ao buscar os dados. Tente novamente mais tarde.</p>';
+      console.error("Error fetching the data:", error);
+      resultDiv.innerHTML = '<p style="color: red;">Error fetching the data. Please try again later.</p>';
       return null;
     }
   }
@@ -291,7 +291,7 @@ if (!isset($_SESSION['id_user'])) {
     const itemId = parseInt(itemIdInput.value);
 
     if (isNaN(itemId) || itemId < 1) {
-      resultDiv.innerHTML = '<p style="color: red;">Por favor, insira um ID válido.</p>';
+      resultDiv.innerHTML = '<p style="color: red;">Please enter a valid ID.</p>';
       return;
     }
 
@@ -314,14 +314,14 @@ if (!isset($_SESSION['id_user'])) {
               : '';
       resultDiv.innerHTML = `
           <h2>${item.name}</h2>
-          <p>${item.description || 'Descrição não disponível.'}</p>
+          <p>${item.description || 'No description available.'}</p>
           ${item.role ? `<p><strong>Role:</strong> ${item.role}</p>` : ''}
           ${item.region ? `<p><strong>Região:</strong> ${item.region}</p>` : ''}
           ${item.type ? `<p><strong>Tipo:</strong> ${item.type}</p>` : ''}
           ${specialStats}
         `;
     } else {
-      resultDiv.innerHTML = `<p style="color: red;">Nenhum item encontrado com o ID ${itemId} na categoria ${category}.</p>`;
+      resultDiv.innerHTML = `<p style="color: red;">No item found with ID ${itemId} in category ${category}.</p>`;
     }
   }
 

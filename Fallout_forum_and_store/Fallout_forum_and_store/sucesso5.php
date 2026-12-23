@@ -1,6 +1,6 @@
 <?php
 session_start();
-$email = $_GET['email'] ?? 'seu email';
+$email = $_GET['email'] ?? 'your email';
 ?>
 <!DOCTYPE html>
 <html lang="pt">
@@ -58,9 +58,9 @@ $email = $_GET['email'] ?? 'seu email';
 </head>
 <body>
 <div class="container">
-    <h1>✅ Sucesso!</h1>
-    <p>Item adicionado com sucesso ao Carrinho!</p>
-    <a href="Carrinho.php"><button class="button">Ir para o Carrinho</button></a>
+    <h1>✅ Success!</h1>
+    <p>Item added to the cart successfully!</p>
+    <a href="Carrinho.php"><button class="button">Go to Cart</button></a>
 </div>
 </body>
 </html>

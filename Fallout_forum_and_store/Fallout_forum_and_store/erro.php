@@ -50,9 +50,9 @@
     </style>
 </head>
 <body>
-<h1>❌ Erro ao Enviar</h1>
-<p>Ocorreu um erro ao enviar a newsletter. Tente novamente mais tarde.</p>
-<a href="index.html"><button class="button">Voltar</button></a>
+<h1>❌ Sending Failed</h1>
+<p>An error occurred while sending the newsletter. Please try again later.</p>
+<a href="index.html"><button class="button">Back</button></a>
 </body>
 </html>
 

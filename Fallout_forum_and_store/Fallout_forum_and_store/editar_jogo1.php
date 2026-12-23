@@ -14,7 +14,7 @@ try {
     $stmt->execute([$id]);
     $jogo = $stmt->fetch(PDO::FETCH_ASSOC);
 } catch (PDOException $e) {
-    die("Erro ao buscar jogo: " . $e->getMessage());
+    die("Error fetching the game: " . $e->getMessage());
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -29,7 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         header("Location: leaderboard_forca.php");
         exit;
     } catch (PDOException $e) {
-        echo "Erro ao atualizar: " . $e->getMessage();
+        echo "Error updating: " . $e->getMessage();
     }
 }
 ?>
@@ -56,13 +56,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 <div class="container mt-5">
-    <h2>Editar Jogo</h2>
+    <h2>Edit Game</h2>
     <form method="POST">
-        <label for="nome_jogador">Nome do Jogador</label>
+        <label for="nome_jogador">Player Name</label>
         <input type="text" name="nome_jogador" class="form-control"
                value="<?= htmlspecialchars($jogo['nome_jogador']) ?>" required>
 
-        <label for="ultima_letra">Última Letra Escolhida</label>
+        <label for="ultima_letra">Last Letter Chosen</label>
         <input type="text" name="ultima_letra" class="form-control"
                value="<?= htmlspecialchars($jogo['ultima_letra']) ?>" required>
 
@@ -70,13 +70,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <input type="text" name="palavra_certa" class="form-control"
                value="<?= htmlspecialchars($jogo['palavra_certa']) ?>" required>
 
-        <label for="venceu">Resultado</label>
+        <label for="venceu">Result</label>
         <select name="venceu" class="form-control" required>
             <option value="1" <?= $jogo['venceu'] == 1 ? 'selected' : '' ?>>Venceu</option>
             <option value="0" <?= $jogo['venceu'] == 0 ? 'selected' : '' ?>>Perdeu</option>
         </select>
 
-        <button type="submit" class="btn btn-success mt-3">Salvar Alterações</button>
+        <button type="submit" class="btn btn-success mt-3">Save Changes</button>
         <a href="leaderboard_forca.php" class="btn btn-secondary mt-3">Cancelar</a>
     </form>
 </div>

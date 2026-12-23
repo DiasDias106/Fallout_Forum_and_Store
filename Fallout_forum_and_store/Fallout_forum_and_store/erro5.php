@@ -51,9 +51,9 @@
     </style>
 </head>
 <body>
-<h1>❌ Erro ao Enviar</h1>
-<p>Ocorreu um erro ao adicionar ao Carrinho. Tente novamente mais tarde.</p>
-<a href="loja_index.html"><button class="button">Voltar a loja</button></a>
+<h1>❌ Sending Failed</h1>
+<p>An error occurred while adding to the cart. Please try again later.</p>
+<a href="loja_index.html"><button class="button">Back to the store</button></a>
 </body>
 </html>
 

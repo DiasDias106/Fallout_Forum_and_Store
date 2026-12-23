@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
         header("Location: loginesignin1.php");
         exit;
     } catch (PDOException $e) {
-        echo "Erro ao excluir a conta: " . $e->getMessage();
+        echo "Error deleting the account: " . $e->getMessage();
     }
 }
 ?>
@@ -77,7 +77,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
                     <li class="nav__item">
                         <a href="jogos.php" class="nav__link">
                             <i class="ri-arrow-right-up-line"></i>
-                            <span>Jogos</span>
+                            <span>Games</span>
                         </a>
                         <ul class="dropdown-menu">
                             <li><a href="jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -137,7 +137,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
                             <li><a href="loginesignin1.php">Login</a></li>
                             <li><a href="loginesignin1.php">Sign in</a></li>
                             <li><a href="queixas2.php">Queixas</a></li>
-                            <li><a href="localizacao2.html">Localização</a></li>
+                            <li><a href="localizacao2.html">Location</a></li>
                             <li><a href="lista_compras.php">Compras</a></li>
                             <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
                         </ul>
@@ -173,12 +173,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
         <div class="form-col">
             <form class="form-box login-form" method="post">
                 <div class="form-title">
-                    <span>Bem Vindo</span>
+                    <span>Welcome</span>
                 </div>
                 <div class="form-inputs">
                     <div class="input-box">
-                        <h1 style="text-align: center;color: white">Bem-vindo, <?php echo htmlspecialchars($_SESSION['username']); ?>!</h1>
-                        <p style="text-align: center;color: white">Você está logado.</p>
+                        <h1 style="text-align: center;color: white">Welcome, <?php echo htmlspecialchars($_SESSION['username']); ?>!</h1>
+                        <p style="text-align: center;color: white">You are logged in.</p>
                     </div>
                     <div class="input-box">
                         <button class="inputs submit-btn" type="submit" name="logout">
@@ -194,7 +194,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
                     </div>
                     <div class="input-box">
                         <button class="inputs submit-btn" type="submit" name="delete1">
-                            <span>Eliminar conta</span>
+                            <span>Delete account</span>
                             <ion-icon name="arrow-forward-outline"></ion-icon>
                         </button>
                     </div>
@@ -239,13 +239,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -253,7 +253,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete1'])) {
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

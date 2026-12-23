@@ -9,13 +9,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 
     if (!$email) {
-        echo "Email inválido.";
+        echo "Invalid email.";
         exit;
     }
 
 
     if (empty($username) || empty($password)) {
-        echo "Por favor, preencha ambos os campos.";
+        echo "Please fill in both fields.";
         exit;
     }
 
@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt->execute();
 
         if ($stmt->fetchColumn() > 0) {
-            echo "User já existe.";
+            echo "User already exists.";
         } else {
 
             $passwordHash = password_hash($password, PASSWORD_DEFAULT);
@@ -42,7 +42,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit;
         }
     } catch (PDOException $e) {
-        echo "Erro ao registrar usuário: " . $e->getMessage();
+        echo "Error registering user: " . $e->getMessage();
     }
 }
 

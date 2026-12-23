@@ -117,18 +117,18 @@
                 <li class="nav__item dropdown">
                     <a href="hub_aplicacoes.html" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Aplicações</span>
+                        <span>Apps</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="adivinhanum.php">Adivinha numero</a></li>
                         <li><a href="calculadora.html">Calculadora</a></li>
                         <li><a href="conversormoedas.php">Converosor Moedas</a></li>
                         <li><a href="contador_final.php">Contador Final</a></li>
-                        <li><a href="jogoforca.php">Jogo Forca</a></li>
-                        <li><a href="jogodosdados.php">Jogo Dados</a></li>
-                        <li><a href="php/maquinadoselos.php">Maquina dos selos</a></li>
+                        <li><a href="jogoforca.php">Hangman</a></li>
+                        <li><a href="jogodosdados.php">Dice Game</a></li>
+                        <li><a href="php/maquinadoselos.php">Seal Machine</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a> </li>
-                        <li><a href="pesquisa_personagem.php">Central de Informações</a> </li>
+                        <li><a href="pesquisa_personagem.php">Information Center</a> </li>
                     </ul>
                 </li>
 
@@ -148,8 +148,8 @@
                         <li><a href="loginesignin.php">Login</a></li>
                         <li><a href="loginesignin.php">Sign in</a></li>
                         <li><a href="queixas.php">Queixas</a></li>
-                        <li><a href="localizacao.html">Localização</a></li>
-                        <li><a href="noticias.html">Noticias</a></li>
+                        <li><a href="localizacao.html">Location</a></li>
+                        <li><a href="noticias.html">News</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a></li>
                     </ul>
                 </li>
@@ -182,28 +182,28 @@
 </header>
 <section class="m-form">
 <div class="form-contai">
-    <h1>Entre em Contato</h1>
+    <h1>Contact Us</h1>
     <form id="emailForm"  action="mail.php" method="POST">
         <div class="form-groupe">
             <label for="email">E-mail:</label>
-            <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+            <input type="email" id="email" name="email" placeholder="Your email" required>
             <span class="error-message" id="emailError"></span>
         </div>
         <div class="form-groupe">
-            <label for="email">Para:</label>
+            <label for="email">To:</label>
             <input type="email" id="email" name="destino" placeholder="Destinatario" required>
             <span class="error-message" id="emailError"></span>
         </div>
         <div class="form-groupe">
-            <label for="name">Assunto:</label>
-            <input type="text" id="name" name="assunto" placeholder="Assunto">
+            <label for="name">Subject:</label>
+            <input type="text" id="name" name="assunto" placeholder="Subject">
         </div>
         <div class="form-groupe">
-            <label for="message">Mensagem:</label>
-            <textarea id="message" name="message" placeholder="Sua mensagem" rows="5" style="width: 100%; border: 1px solid #ccc; border-radius: 4px; padding: 10px; font-size: 1rem;" required></textarea>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Your message" rows="5" style="width: 100%; border: 1px solid #ccc; border-radius: 4px; padding: 10px; font-size: 1rem;" required></textarea>
         </div>
         <div class="form-groupe">
-            <button type="submit">Enviar</button>
+            <button type="submit">Send</button>
         </div>
     </form>
 </div>
@@ -230,13 +230,13 @@
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -244,7 +244,7 @@
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>
@@ -292,7 +292,7 @@
     form.addEventListener('submit', (event) => {
         if (!emailInput.value.includes('@')) {
             event.preventDefault();
-            emailError.textContent = 'Por favor, insira um e-mail válido.';
+            emailError.textContent = 'Please enter a valid email.';
         } else {
             emailError.textContent = '';
         }

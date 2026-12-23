@@ -51,9 +51,9 @@
     </style>
 </head>
 <body>
-<h1>❌ Erro ao Enviar</h1>
-<p>Ocorreu um erro ao enviar o email. Tente novamente mais tarde.</p>
-<a href="queixas2.php"><button class="button">Voltar</button></a>
+<h1>❌ Sending Failed</h1>
+<p>An error occurred while sending the email. Please try again later.</p>
+<a href="queixas2.php"><button class="button">Back</button></a>
 </body>
 </html>
 

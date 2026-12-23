@@ -10,9 +10,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $assunto = $_POST['assunto'];
     $mensagem = $_POST['message'];
 
-    // Validação básica
+    // Basic validation
     if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        echo "E-mail inválido!";
+        echo "Invalid email!";
         exit;
     }
 
@@ -22,8 +22,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = //introduza aqui o seu email
-        $mail->Password = //introduza aqui a sua pass de aplicação
+        $mail->Username = //enter your email here
+        $mail->Password = //enter your app password here
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
 
@@ -36,14 +36,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $mail->AltBody = strip_tags($mensagem);
 
         $mail->send();
-        echo 'Email enviado com sucesso para ' . $email . '!';
+        echo 'Email sent successfully to ' . $email . '!';
         header('Location: sucesso2.php?email=' . urlencode($email));
     } catch (Exception $e) {
-        echo "Erro ao enviar o e-mail: {$mail->ErrorInfo}";
+        echo "Error sending the email: {$mail->ErrorInfo}";
         header('Location: erro2.php');
     }
 } else {
-    echo "Erro: Formulário não enviado corretamente.";
+    echo "Error: Form not submitted correctly.";
     header('Location: erro2.php');
 }
 ?>

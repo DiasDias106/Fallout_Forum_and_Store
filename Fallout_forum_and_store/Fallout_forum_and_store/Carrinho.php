@@ -1,13 +1,13 @@
 <?php
 session_start();
 if (!isset($_SESSION['carrinho']) || empty($_SESSION['carrinho'])) {
-    echo "<h1 style='text-align: center;font-size: 70px'>O carrinho está vazio!</h1>";
+    echo "<h1 style='text-align: center;font-size: 70px'>Your cart is empty!</h1>";
     echo "<div style='display: flex; justify-content: center; height: 50vh;'>
         <img src='imagens_loja/empty-cart.png'>
       </div>";
     echo "<a href='loja_index.html'>
           <div style='display: flex; justify-content: center; height: 50vh;'>
-          <button style='height: 5vh;width: 50vh;border-radius: 20px;padding: 12px 20px;background-color: #ff8c00;color: white;font-size: 16px; font-weight: bold;border: none;cursor: pointer;transition: background-color 0.3s;'>Voltar a Loja!</button></a>
+          <button style='height: 5vh;width: 50vh;border-radius: 20px;padding: 12px 20px;background-color: #ff8c00;color: white;font-size: 16px; font-weight: bold;border: none;cursor: pointer;transition: background-color 0.3s;'>Back to the Store!</button></a>
           </div>";
     exit;
 }
@@ -111,7 +111,7 @@ if (isset($_POST['remover'])) {
                 <li class="nav__item">
                     <a href="jogos.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Jogos</span>
+                        <span>Games</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -171,7 +171,7 @@ if (isset($_POST['remover'])) {
                         <li><a href="loginesignin1.php">Login</a></li>
                         <li><a href="loginesignin1.php">Sign in</a></li>
                         <li><a href="queixas2.php">Queixas</a></li>
-                        <li><a href="localizacao2.html">Localização</a></li>
+                        <li><a href="localizacao2.html">Location</a></li>
                         <li><a href="lista_compras.php">Compras</a></li>
                         <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
                     </ul>
@@ -203,13 +203,13 @@ if (isset($_POST['remover'])) {
         </div>
     </nav>
 </header>
-<h1 style="margin-top: 100px;color: black">Carrinho de Compras</h1>
+<h1 style="margin-top: 100px;color: black">Shopping Cart</h1>
 <table border="1" style="width: 100%; border-collapse: collapse; background-color: white; color: black;">
     <tr>
         <th style="padding: 10px; background-color: #ff8c00; color: white;">Produto</th>
-        <th style="padding: 10px; background-color: #ff8c00; color: white;">Preço</th>
+        <th style="padding: 10px; background-color: #ff8c00; color: white;">Price</th>
         <th style="padding: 10px; background-color: #ff8c00; color: white;">Quantidade</th>
-        <th style="padding: 10px; background-color: #ff8c00; color: white;">Ações</th>
+        <th style="padding: 10px; background-color: #ff8c00; color: white;">Actions</th>
     </tr>
     <?php foreach ($_SESSION['carrinho'] as $index => $item): ?>
         <tr style="text-align: center; color: black; background-color: white;">
@@ -232,7 +232,7 @@ if (isset($_POST['remover'])) {
 </div>
 <div id="msg-card" class="msg-card" style="display: none;">
     <div class="msg-card-content">
-        <p id="msg">Compra finalizada com sucesso!</p>
+        <p id="msg">Purchase completed successfully!</p>
     </div>
 </div>
 <footer style="margin-top: 180px">
@@ -257,13 +257,13 @@ if (isset($_POST['remover'])) {
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -271,7 +271,7 @@ if (isset($_POST['remover'])) {
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

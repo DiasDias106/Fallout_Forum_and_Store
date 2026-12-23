@@ -59,18 +59,18 @@ if (!isset($_SESSION['id_user'])) {
                 <li class="nav__item dropdown">
                     <a href="hub_aplicacoes.html" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Aplicações</span>
+                        <span>Apps</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="adivinhanum.php">Adivinha numero</a></li>
                         <li><a href="calculadora.html">Calculadora</a></li>
                         <li><a href="conversormoedas.php">Converosor Moedas</a></li>
                         <li><a href="contador_final.php">Contador Final</a></li>
-                        <li><a href="jogoforca.php">Jogo Forca</a></li>
-                        <li><a href="jogodosdados.php">Jogo Dados</a></li>
-                        <li><a href="php/maquinadoselos.php">Maquina dos selos</a></li>
+                        <li><a href="jogoforca.php">Hangman</a></li>
+                        <li><a href="jogodosdados.php">Dice Game</a></li>
+                        <li><a href="php/maquinadoselos.php">Seal Machine</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a> </li>
-                        <li><a href="pesquisa_personagem.php">Central de Informações</a> </li>
+                        <li><a href="pesquisa_personagem.php">Information Center</a> </li>
                     </ul>
                 </li>
 
@@ -90,8 +90,8 @@ if (!isset($_SESSION['id_user'])) {
                         <li><a href="loginesignin.php">Login</a></li>
                         <li><a href="loginesignin.php">Sign in</a></li>
                         <li><a href="queixas.php">Queixas</a></li>
-                        <li><a href="localizacao.html">Localização</a></li>
-                        <li><a href="contactos.html">Contactos</a></li>
+                        <li><a href="localizacao.html">Location</a></li>
+                        <li><a href="contactos.html">Contacts</a></li>
                         <li><a href="Descarregaveis.html">Descarregaveis</a></li>
                     </ul>
                 </li>
@@ -129,10 +129,10 @@ if (!isset($_SESSION['id_user'])) {
     <div class="row">
         <div class="col-xs-12 col-md-4"></div>
         <div class="col-xs-12 col-md-4">
-            <legend style="padding-top: 10px;">Conversor de Dinheiro</legend>
+            <legend style="padding-top: 10px;">Currency Converter</legend>
             <label style="padding-top: 10px">Insira quantia:</label>
             <input style="margin-top: 10px" class="form-control mosca" id="dinheiro" type="number" step="any">
-            <label style="padding-top: 10px">Escolha a moeda a converter:</label><br>
+            <label style="padding-top: 10px">Choose the currency to convert:</label><br>
     <select style="width: 150px;margin-top: 10px"  id="txtcambio">
         <option value="EUR">EUR</option>
         <option value="PTE">PTE</option>
@@ -143,7 +143,7 @@ if (!isset($_SESSION['id_user'])) {
         <option value="AON">AON</option>
         <option value="CAP">CAP</option>
     </select><br>
-    <label style="padding-top: 10px" for="convertido">Conversão:</label>
+    <label style="padding-top: 10px" for="convertido">Conversion:</label>
     <input style="margin-top: 10px" class="form-control mosca" id="convertido" readonly>
     </div>
         <div class="col-xs-12 col-md-4"></div>
@@ -197,13 +197,13 @@ if (!isset($_SESSION['id_user'])) {
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -211,7 +211,7 @@ if (!isset($_SESSION['id_user'])) {
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

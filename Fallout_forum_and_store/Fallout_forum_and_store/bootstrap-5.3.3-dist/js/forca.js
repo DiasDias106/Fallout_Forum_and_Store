@@ -58,11 +58,11 @@ function atualizarJogo() {
     letrasErradasEl.textContent = `Letras erradas: ${letrasErradas.join(", ")}`;
 
     if (!palavraEl.textContent.includes("_")) {
-        mensagemEl.textContent = "Você venceu! ☢️";
+        mensagemEl.textContent = "You won! ☢️";
         salvarResultado(true);
         letrasEl.innerHTML = "";
     } else if (letrasErradas.length >= maxTentativas) {
-        mensagemEl.textContent = `Você perdeu! A palavra era "${palavraEscolhida}".`;
+        mensagemEl.textContent = `You lost! The word was "${palavraEscolhida}".`;
         salvarResultado(false);
         letrasEl.innerHTML = "";
     }
@@ -83,7 +83,7 @@ function salvarResultado(venceu) {
         .then(data => {
             console.log(data.message);
         })
-        .catch(error => console.error('Erro:', error));
+        .catch(error => console.error('Error:', error));
 }
 
 iniciarjogo();

@@ -101,7 +101,7 @@
                 <li class="nav__item">
                     <a href="jogos.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Jogos</span>
+                        <span>Games</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -161,7 +161,7 @@
                         <li><a href="loginesignin1.php">Login</a></li>
                         <li><a href="loginesignin1.php">Sign in</a></li>
                         <li><a href="queixas2.php">Queixas</a></li>
-                        <li><a href="localizacao2.html">Localização</a></li>
+                        <li><a href="localizacao2.html">Location</a></li>
                         <li><a href="lista_compras.php">Compras</a></li>
                         <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
                     </ul>
@@ -195,28 +195,28 @@
 </header>
 <section class="m-form">
     <div class="form-contai">
-        <h1>Entre em Contato</h1>
+        <h1>Contact Us</h1>
         <form id="emailForm"  action="mail2.php" method="POST">
             <div class="form-groupe">
                 <label for="email">E-mail:</label>
-                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
                 <span class="error-message" id="emailError"></span>
             </div>
             <div class="form-groupe">
-                <label for="email">Para:</label>
+                <label for="email">To:</label>
                 <input type="email" id="email" name="destino" placeholder="Destinatario" required>
                 <span class="error-message" id="emailError"></span>
             </div>
             <div class="form-groupe">
-                <label for="name">Assunto:</label>
-                <input type="text" id="name" name="assunto" placeholder="Assunto">
+                <label for="name">Subject:</label>
+                <input type="text" id="name" name="assunto" placeholder="Subject">
             </div>
             <div class="form-groupe">
-                <label for="message">Mensagem:</label>
-                <textarea id="message" name="message" placeholder="Sua mensagem" rows="5" style="width: 100%; border: 1px solid #ccc; border-radius: 4px; padding: 10px; font-size: 1rem;" required></textarea>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" placeholder="Your message" rows="5" style="width: 100%; border: 1px solid #ccc; border-radius: 4px; padding: 10px; font-size: 1rem;" required></textarea>
             </div>
             <div class="form-groupe">
-                <button type="submit">Enviar</button>
+                <button type="submit">Send</button>
             </div>
         </form>
     </div>
@@ -243,13 +243,13 @@
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -257,7 +257,7 @@
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>
@@ -305,7 +305,7 @@
     form.addEventListener('submit', (event) => {
         if (!emailInput.value.includes('@')) {
             event.preventDefault();
-            emailError.textContent = 'Por favor, insira um e-mail válido.';
+            emailError.textContent = 'Please enter a valid email.';
         } else {
             emailError.textContent = '';
         }

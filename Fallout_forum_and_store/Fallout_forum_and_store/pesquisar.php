@@ -10,7 +10,7 @@ try {
     $conn = new PDO("mysql:host=$servername;dbname=$dbname;charset=utf8", $username, $password);
     $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 } catch (PDOException $e) {
-    echo json_encode(['error' => 'Falha na conexão com o banco de dados: ' . $e->getMessage()]);
+    echo json_encode(['error' => 'Database connection failed: ' . $e->getMessage()]);
     exit();
 }
 
@@ -35,7 +35,7 @@ if ($termo !== "") {
 
         echo json_encode($sugestoes);
     } catch (PDOException $e) {
-        echo json_encode(['error' => 'Erro ao executar a consulta: ' . $e->getMessage()]);
+        echo json_encode(['error' => 'Error running the query: ' . $e->getMessage()]);
     }
 } else {
     echo json_encode([]);

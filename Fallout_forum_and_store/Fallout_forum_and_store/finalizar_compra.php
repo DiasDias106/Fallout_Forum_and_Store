@@ -7,11 +7,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['finalizar_compra'])) 
     $nome_comprador = $_SESSION['username'];
 
     try {
-        // Iniciar transação
+        // Start transaction
         $pdo->beginTransaction();
 
         foreach ($_SESSION['carrinho'] as $item) {
-            // Inserir a compra
+            // Insert the purchase
             $sql = "INSERT INTO venda (comprador, produto, preco, id_user) 
                     VALUES (:comprador, :produto, :preco, :id_user)";
             $stmt = $pdo->prepare($sql);
@@ -40,7 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['finalizar_compra'])) 
 
             if (!$produtoAtualizado) {
                 $pdo->rollBack();
-                echo "<script>alert('Produto esgotado ou não encontrado: " . htmlspecialchars($item['nome']) . "');</script>";
+                echo "<script>alert('Product sold out or not found: " . htmlspecialchars($item['nome']) . "');</script>";
                 exit;
             }
         }
@@ -53,7 +53,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['finalizar_compra'])) 
 
     } catch (PDOException $e) {
         $pdo->rollBack();
-        die("Erro ao finalizar a compra: " . $e->getMessage());
+        die("Error completing the purchase: " . $e->getMessage());
     }
 }
 ?>

@@ -29,18 +29,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['update'])) {
 
             $allowed_types = ['jpg', 'jpeg', 'png', 'gif'];
             if (!in_array($imageFileType, $allowed_types)) {
-                die("Formato de imagem não permitido. Apenas JPG, JPEG, PNG e GIF são aceitos.");
+                die("Image format not allowed. Only JPG, JPEG, PNG and GIF are accepted.");
             }
 
             $check = getimagesize($_FILES['foto_perfil']['tmp_name']);
             if ($check === false) {
-                die("O arquivo enviado não é uma imagem válida.");
+                die("The uploaded file is not a valid image.");
             }
 
             if (move_uploaded_file($_FILES['foto_perfil']['tmp_name'], $target_file)) {
                 $novo_nome_imagem = $foto_nome;
             } else {
-                echo "Erro ao fazer upload da foto. Tente novamente.";
+                echo "Error uploading the photo. Please try again.";
                 exit;
             }
         }
@@ -54,10 +54,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['update'])) {
         ]);
 
         $_SESSION['username'] = $_POST['username'];
-        echo "<script>alert('Dados atualizados com sucesso!'); window.location.href='atualiza_dados.php';</script>";
+        echo "<script>alert('Details updated successfully!'); window.location.href='atualiza_dados.php';</script>";
         exit;
     } catch (PDOException $e) {
-        echo "Erro ao atualizar: " . $e->getMessage();
+        echo "Error updating: " . $e->getMessage();
     }
 }
 ?>
@@ -162,13 +162,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['update'])) {
 <div class="container">
     <h1>Atualizar Conta</h1>
     <form method="post">
-        <label for="username">Nome de Usuário:</label>
+        <label for="username">Username:</label>
         <input type="text" name="username" id="username" value="<?php echo htmlspecialchars($user['username']); ?>" required>
 
         <label for="email">Email:</label>
         <input type="email" name="email" id="email" value="<?php echo htmlspecialchars($user['email']); ?>" required>
 
-        <label for="foto_perfil">Foto de Perfil:</label>
+        <label for="foto_perfil">Profile Photo:</label>
         <input type="file" name="foto_perfil" id="foto_perfil" accept="image/*">
 
         <button type="submit" name="update">Salvar</button>

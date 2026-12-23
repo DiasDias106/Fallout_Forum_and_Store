@@ -12,7 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $password = $_POST['password'];
 
     if (empty($username) || empty($password)) {
-        echo "Por favor, preencha ambos os campos.";
+        echo "Please fill in both fields.";
         exit;
     }
 
@@ -39,15 +39,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 header("Location: logout1.php");
                 exit;
             } else {
-                header("Location: loginesignin1.php?error= Senha incorreta.");
+                header("Location: loginesignin1.php?error= Incorrect password.");
                 exit;
             }
         } else {
-            header("Location: loginesignin1.php?error= User nao encontrado.");
+            header("Location: loginesignin1.php?error= User not found.");
             exit;
         }
     } catch (PDOException $e) {
-        header("Location: loginesignin1.php?error= Erro ao verificar User: " . $e->getMessage());
+        header("Location: loginesignin1.php?error= Error checking user: " . $e->getMessage());
         exit;
     }
 }

@@ -10,7 +10,7 @@ function adicionar (valor) {
 function converter() {
     let valor = parseFloat(dinheiro.value);
     if (isNaN(valor) || valor <= 0) {
-        alert("Por favor, insira um valor válido.");
+        alert("Please enter a valid value.");
         return;
     }
 

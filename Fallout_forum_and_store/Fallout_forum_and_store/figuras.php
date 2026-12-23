@@ -86,7 +86,7 @@ session_start();
                 <li class="nav__item">
                     <a href="jogos.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Jogos</span>
+                        <span>Games</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="jogos/jogo1.php">Fallout 4 G.O.T.Y</a></li>
@@ -146,7 +146,7 @@ session_start();
                         <li><a href="loginesignin1.php">Login</a></li>
                         <li><a href="loginesignin1.php">Sign in</a></li>
                         <li><a href="queixas2.php">Queixas</a></li>
-                        <li><a href="localizacao2.html">Localização</a></li>
+                        <li><a href="localizacao2.html">Location</a></li>
                         <li><a href="lista_compras.php">Compras</a></li>
                         <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
                     </ul>
@@ -179,7 +179,7 @@ session_start();
     </nav>
 </header>
 <div class="search-container" style="margin-top: 120px;justify-self: center">
-    <input type="text" id="pesquisa" placeholder="Pesquisar..." autocomplete="off" class="search-bar">
+    <input type="text" id="pesquisa" placeholder="Search..." autocomplete="off" class="search-bar">
     <button class="search-button">🔍</button>
     <div id="ss"></div>
 </div>
@@ -201,7 +201,7 @@ session_start();
                 echo "<div class='card-style'>";
                 echo "<img src='" . htmlspecialchars($row['imagem']) . "' alt='" . htmlspecialchars($row['nome']) . "'>";
                 echo "<h3>" . htmlspecialchars($row['nome']) . "</h3>";
-                echo "<p class='price'>Preço: €" . number_format($row['preco'], 2, ',', '.') . "</p>";
+                echo "<p class='price'>Price: €" . number_format($row['preco'], 2, ',', '.') . "</p>";
                 echo "</div>";
                 echo "</a>";
             }
@@ -210,7 +210,7 @@ session_start();
         }
 
     } catch (PDOException $e) {
-        echo "Erro ao buscar produtos: " . $e->getMessage();
+        echo "Error fetching products: " . $e->getMessage();
     }
 
     ?>
@@ -218,7 +218,7 @@ session_start();
     <?php
     if (isset($_SESSION['cargo']) && $_SESSION['cargo'] == 'admin') {
         echo '<div style="text-align: center; margin-top: 20px;">
-            <a href="adicionarfigura.php" class="btn btn-primary">Adicionar itens a lista de figuras</a>
+            <a href="adicionarfigura.php" class="btn btn-primary">Add items to the figures list</a>
           </div>';
     }
     ?>
@@ -245,13 +245,13 @@ session_start();
                 <h3>Forum</h3>
             </li>
             <li>
-                <a href="sobre.html" class="footer-link">Sobre</a>
+                <a href="sobre.html" class="footer-link">About</a>
             </li>
             <li>
-                <a href="noticias.html" class="footer-link">Noticias</a>
+                <a href="noticias.html" class="footer-link">News</a>
             </li>
             <li>
-                <a href="hub_aplicacoes.html" class="footer-link">Aplicações</a>
+                <a href="hub_aplicacoes.html" class="footer-link">Apps</a>
             </li>
         </ul>
         <ul class="footer-list">
@@ -259,7 +259,7 @@ session_start();
                 <h3>Loja</h3>
             </li>
             <li>
-                <a href="jogos.php" class="footer-link">Jogos</a>
+                <a href="jogos.php" class="footer-link">Games</a>
             </li>
             <li>
                 <a href="outros.php" class="footer-link">Items</a>

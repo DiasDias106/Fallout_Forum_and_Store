@@ -11,20 +11,20 @@ if (!isset($_SESSION['id_user'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabela de Vendas</title>
+    <title>Sales Table</title>
     <link rel="stylesheet" href="css/estilos10.css">
 </head>
 <body>
-<h1>Últimas Compras do Usuário Logado</h1>
-<button onclick="fetchPurchases()">Buscar Últimas 10 Compras</button>
+<h1>Latest Purchases of the Logged-in User</h1>
+<button onclick="fetchPurchases()">Get Last 10 Purchases</button>
 <table id="salesTable">
     <thead>
     <tr>
         <th>ID</th>
-        <th>Nome</th>
+        <th>Name</th>
         <th>Produto</th>
         <th>Quantidade</th>
-        <th>Valor</th>
+        <th>Amount</th>
     </tr>
     </thead>
     <tbody></tbody>
@@ -55,7 +55,7 @@ if (!isset($_SESSION['id_user'])) {
                 tbody.innerHTML += row;
             });
         } catch (error) {
-            console.error("Erro ao buscar os dados:", error);
+            console.error("Error fetching the data:", error);
         }
     }
 </script>
