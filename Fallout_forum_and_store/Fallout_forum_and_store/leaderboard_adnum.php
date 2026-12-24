@@ -7,6 +7,8 @@ if (!isset($_SESSION['id_user'])) {
     exit;
 }
 
+$isAdmin = isset($_SESSION['cargo']) && $_SESSION['cargo'] === 'admin';
+
 try {
     $stmt = $pdo->query("SELECT * FROM adivinhanumero ORDER BY id_jogo asc");
     $jogos = $stmt->fetchAll(PDO::FETCH_ASSOC);
@@ -14,8 +16,8 @@ try {
     die("Error fetching records: " . htmlspecialchars($e->getMessage()));
 }
 
-if (isset($_GET['remover_id'])) {
-    $id = filter_var($_GET['remover_id'], FILTER_SANITIZE_NUMBER_INT);
+if ($isAdmin && $_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['remover_id'])) {
+    $id = (int) $_POST['remover_id'];
     try {
         $stmt = $pdo->prepare("DELETE FROM adivinhanumero WHERE id_jogo = ?");
         $stmt->execute([$id]);
@@ -206,8 +208,8 @@ if (isset($_GET['remover_id'])) {
             <th>Player Name</th>
             <th>Chosen Number</th>
             <th>Correct Number</th>
-            <th>Tentativas</th>
-            <?php if ($_SESSION['cargo'] == 'admin'): ?>
+            <th>Attempts</th>
+            <?php if ($isAdmin): ?>
                 <th>Actions</th>
             <?php endif; ?>
         </tr>
@@ -220,11 +222,9 @@ if (isset($_GET['remover_id'])) {
                 <td><?= htmlspecialchars($jogo['numero_escolhido']) ?></td>
                 <td><?= htmlspecialchars($jogo['numero_correto']) ?></td>
                 <td><?= htmlspecialchars($jogo['tentativas']) ?></td>
-                <?php if ($_SESSION['cargo'] == 'admin'): ?>
+                <?php if ($isAdmin): ?>
                     <td>
-                        <a href="?remover_id=<?= $jogo['id_jogo'] ?>" onclick="return confirm('Remove this record?')">
-                            <button>Remove</button>
-                        </a>
+                        <form method="post" style="display:inline" onsubmit="return confirm('Remove this record?')"><input type="hidden" name="remover_id" value="<?= (int) $jogo['id_jogo'] ?>"><button type="submit">Remove</button></form>
                         <a href="editar_jogo.php?id=<?= $jogo['id_jogo'] ?>">
                             <button>Edit</button>
                         </a>

@@ -7,6 +7,11 @@ if (!isset($_SESSION['id_user'])) {
     exit;
 }
 
+if (!isset($_SESSION['cargo']) || $_SESSION['cargo'] !== 'admin') {
+    http_response_code(403);
+    die('Access denied.');
+}
+
 $id_produto = isset($_GET['id_produto']) ? $_GET['id_produto'] : null;
 
 if ($id_produto) {

@@ -3,7 +3,7 @@ session_start();
 include 'cnn.php';
 
 if (!isset($_SESSION['cargo']) || $_SESSION['cargo'] !== 'admin') {
-    die("Acesso negado!");
+    die('Access denied.');
 }
 
 $id = $_GET['id'];
@@ -65,7 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <label for="numero_correto">Correct Number</label>
         <input type="number" name="numero_correto" class="form-control" value="<?= htmlspecialchars($jogo['numero_correto']) ?>" required>
 
-        <label for="tentativas">Tentativas</label>
+        <label for="tentativas">Attempts</label>
         <input type="number" name="tentativas" class="form-control" value="<?= htmlspecialchars($jogo['tentativas']) ?>" required>
 
         <button type="submit" class="btn btn-success mt-3">Save Changes</button>

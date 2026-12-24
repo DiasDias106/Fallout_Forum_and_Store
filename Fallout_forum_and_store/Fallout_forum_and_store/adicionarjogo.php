@@ -1,4 +1,9 @@
 <?php
+session_start();
+if (!isset($_SESSION['cargo']) || $_SESSION['cargo'] !== 'admin') {
+    http_response_code(403);
+    die('Access denied.');
+}
 include 'cnn1.php';
 
 try {
@@ -12,6 +17,12 @@ try {
             echo "Please fill in all required fields correctly!";
             exit;
         }
+        // Only relative site paths or http(s) links (blocks javascript: and other schemes)
+        if (!preg_match('#^(https?://|[A-Za-z0-9_./-]+$)#i', $caminho) || stripos($caminho, 'javascript:') !== false) {
+            echo "Invalid product path.";
+            exit;
+        }
+
 
         if ($preco <= 0) {
             echo "The price must be greater than zero.";

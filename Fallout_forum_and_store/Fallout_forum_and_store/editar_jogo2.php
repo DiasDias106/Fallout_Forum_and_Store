@@ -4,7 +4,7 @@ include 'cnn.php';
 
 
 if (!isset($_SESSION['cargo']) || $_SESSION['cargo'] !== 'admin') {
-    die("Acesso negado!");
+    die('Access denied.');
 }
 
 

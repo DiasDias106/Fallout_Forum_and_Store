@@ -7,6 +7,8 @@ if (!isset($_SESSION['id_user'])) {
     exit;
 }
 
+$isAdmin = (isset($_SESSION['cargo']) && $_SESSION['cargo'] === 'admin') || (isset($_SESSION['username']) && $_SESSION['username'] === 'administrador');
+
 try {
     $stmt = $pdo->query("SELECT * FROM forca");
     $jogos = $stmt->fetchAll(PDO::FETCH_ASSOC);
@@ -14,8 +16,8 @@ try {
     die("Error fetching records: " . htmlspecialchars($e->getMessage()));
 }
 
-if (isset($_GET['remover_id'])) {
-    $id = filter_var($_GET['remover_id'], FILTER_SANITIZE_NUMBER_INT);
+if ($isAdmin && $_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['remover_id'])) {
+    $id = (int) $_POST['remover_id'];
     try {
         $stmt = $pdo->prepare("DELETE FROM forca WHERE id_jogo = ?");
         $stmt->execute([$id]);
@@ -206,7 +208,7 @@ if (isset($_GET['remover_id'])) {
             <th>Letra Escolhida</th>
             <th>Palavra certa</th>
             <th>Venceu</th>
-            <?php if (!empty($_SESSION['cargo']) && $_SESSION['cargo'] === 'admin' || $_SESSION['username'] === 'administrador'): ?>
+            <?php if ($isAdmin): ?>
                 <th>Actions</th>
             <?php endif; ?>
         </tr>
@@ -219,12 +221,10 @@ if (isset($_GET['remover_id'])) {
                 <td><?= htmlspecialchars($jogo['letra_escolhida']) ?></td>
                 <td><?= htmlspecialchars($jogo['palavra_certa']) ?></td>
                 <td><?= $jogo['venceu'] ? 'Yes' : 'No' ?></td>
-                <?php if (!empty($_SESSION['cargo']) && $_SESSION['cargo'] === 'admin' || $_SESSION['username'] === 'administrador'): ?>
+                <?php if ($isAdmin): ?>
                     <td>
-                        <a href="?remover_id=<?= $jogo['id_jogo'] ?>" onclick="return confirm('Remove this record?')">
-                            <button>Remove</button>
-                        </a>
-                        <a href="editar_jogo.php?id=<?= $jogo['id_jogo'] ?>">
+                        <form method="post" style="display:inline" onsubmit="return confirm('Remove this record?')"><input type="hidden" name="remover_id" value="<?= (int) $jogo['id_jogo'] ?>"><button type="submit">Remove</button></form>
+                        <a href="editar_jogo1.php?id=<?= $jogo['id_jogo'] ?>">
                             <button>Edit</button>
                         </a>
                     </td>

@@ -90,7 +90,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['adicionar_carrinho'])
 ?>
 <?php
 include '../cnn1.php';
-if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto']) && isset($_SESSION['cargo']) && $_SESSION['cargo'] === 'admin') {
     $id_produto = $id;
 
     try {
