@@ -6,7 +6,7 @@ require 'vendor/autoload.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $destino = isset($_POST['destino']) ? $_POST['destino'] : 'No name';
-    $emailAddress = isset($_POST['email']) ? $_POST['email'] : 'Sem email';
+    $emailAddress = isset($_POST['email']) ? $_POST['email'] : 'No email';
     $message = isset($_POST['message']) ? $_POST['message'] : 'No message';
     $assunto = isset($_POST['assunto']) ? $_POST['assunto'] : 'No message';
 

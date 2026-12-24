@@ -22,8 +22,8 @@ if (!isset($_SESSION['id_user'])) {
     <tr>
         <th>ID</th>
         <th>Name</th>
-        <th>Produto</th>
-        <th>Quantidade</th>
+        <th>Product</th>
+        <th>Quantity</th>
         <th>Amount</th>
     </tr>
     </thead>

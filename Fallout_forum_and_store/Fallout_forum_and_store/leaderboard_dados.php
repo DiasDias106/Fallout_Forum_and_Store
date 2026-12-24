@@ -116,7 +116,7 @@ if (isset($_GET['remover_id'])) {
                 <li class="nav__item">
                     <a href="sobre.html" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>jogos</span>
+                        <span>Games</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="fallout_76.html">Fallout 76</a></li>
@@ -136,14 +136,14 @@ if (isset($_GET['remover_id'])) {
                         <span>Apps</span>
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a href="adivinhanum.php">Adivinha numero</a></li>
-                        <li><a href="calculadora.html">Calculadora</a></li>
-                        <li><a href="conversormoedas.php">Converosor Moedas</a></li>
-                        <li><a href="contador_final.php">Contador Final</a></li>
+                        <li><a href="adivinhanum.php">Guess the Number</a></li>
+                        <li><a href="calculadora.html">Calculator</a></li>
+                        <li><a href="conversormoedas.php">Currency Converter</a></li>
+                        <li><a href="contador_final.php">Countdown</a></li>
                         <li><a href="jogoforca.php">Hangman</a></li>
                         <li><a href="jogodosdados.php">Dice Game</a></li>
                         <li><a href="php/maquinadoselos.php">Seal Machine</a></li>
-                        <li><a href="Descarregaveis.html">Descarregaveis</a> </li>
+                        <li><a href="Descarregaveis.html">Downloads</a> </li>
                         <li><a href="pesquisa_personagem.php">Information Center</a> </li>
                     </ul>
                 </li>
@@ -151,7 +151,7 @@ if (isset($_GET['remover_id'])) {
                 <li class="nav__item">
                     <a href="loading_page2.html" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Outros</span>
+                        <span>Other</span>
                     </a>
                 </li>
 
@@ -163,10 +163,10 @@ if (isset($_GET['remover_id'])) {
                     <ul class="dropdown-menu">
                         <li><a href="loginesignin.php">Login</a></li>
                         <li><a href="loginesignin.php">Sign in</a></li>
-                        <li><a href="queixas.php">Queixas</a></li>
+                        <li><a href="queixas.php">Complaints</a></li>
                         <li><a href="localizacao.html">Location</a></li>
                         <li><a href="noticias.html">News</a></li>
-                        <li><a href="Descarregaveis.html">Descarregaveis</a></li>
+                        <li><a href="Descarregaveis.html">Downloads</a></li>
                     </ul>
                 </li>
             </ul>
@@ -204,8 +204,8 @@ if (isset($_GET['remover_id'])) {
         <tr>
             <th>ID</th>
             <th>Player Name</th>
-            <th>Quantidade</th>
-            <th>Aposta</th>
+            <th>Quantity</th>
+            <th>Bet</th>
             <?php if ($_SESSION['cargo'] == 'admin'): ?>
                 <th>Actions</th>
             <?php endif; ?>
@@ -221,8 +221,8 @@ if (isset($_GET['remover_id'])) {
                 <?php if ($_SESSION['cargo'] == 'admin'): ?>
                     <td>
                         <a href="?remover_id=<?= $jogo['id_jogo'] ?>"
-                           onclick="return confirm('Deseja remover este registro?')">
-                            <button>Remover</button>
+                           onclick="return confirm('Remove this record?')">
+                            <button>Remove</button>
                         </a>
                         <a href="editar_jogo2.php?id=<?= $jogo['id_jogo'] ?>">
                             <button>Edit</button>
@@ -269,7 +269,7 @@ if (isset($_GET['remover_id'])) {
         </ul>
         <ul class="footer-list">
             <li>
-                <h3>Loja</h3>
+                <h3>Store</h3>
             </li>
             <li>
                 <a href="jogos.php" class="footer-link">Games</a>
@@ -278,7 +278,7 @@ if (isset($_GET['remover_id'])) {
                 <a href="outros.php" class="footer-link">Items</a>
             </li>
             <li>
-                <a href="loja_index.html" class="footer-link">Destaques</a>
+                <a href="loja_index.html" class="footer-link">Highlights</a>
             </li>
         </ul>
         <div id="footer_subscribe">

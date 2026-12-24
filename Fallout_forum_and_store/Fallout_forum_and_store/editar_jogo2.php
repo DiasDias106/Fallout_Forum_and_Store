@@ -78,16 +78,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <input type="text" name="nome_jogador" class="form-control"
                value="<?= htmlspecialchars($jogo['nome_jogador']) ?>" required>
 
-        <label for="quantidade">Quantidade</label>
+        <label for="quantidade">Quantity</label>
         <input type="number" name="quantidade" class="form-control"
                value="<?= htmlspecialchars($jogo['quantidade']) ?>" required>
 
-        <label for="aposta">Aposta</label>
+        <label for="aposta">Bet</label>
         <input type="number" name="aposta" class="form-control"
                value="<?= htmlspecialchars($jogo['aposta']) ?>" required>
 
         <button type="submit" class="btn btn-success mt-3">Save Changes</button>
-        <a href="leaderboard_dados.php" class="btn btn-secondary mt-3">Cancelar</a>
+        <a href="leaderboard_dados.php" class="btn btn-secondary mt-3">Cancel</a>
     </form>
 </div>
 </body>

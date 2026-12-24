@@ -50,7 +50,7 @@ Get exclusive figures of your favourite Fallout characters and receive a free su
 🛍️ <b>New Products at the Atomic Shop</b><br>
 This month our store received new collectibles and special game editions to make your collection even more complete. Check out some of the must-have releases!<br><br>
 
-- <b>Figura Fallout 4 - Power Armor</b><br>
+- <b>Fallout 4 Figure - Power Armor</b><br>
 - <b>Vault Boy Figure - Limited Edition</b><br>
 - <b>Fallout Games - GOTY (Game of the Year) Edition</b><br><br>
 
@@ -110,7 +110,7 @@ Get exclusive figures of your favourite Fallout characters and receive a free su
 🛍️ <b>New Products at the Atomic Shop</b><br>
 This month our store received new collectibles and special game editions to make your collection even more complete. Check out some of the must-have releases!<br><br>
 
-- <b>Figura Fallout 4 - Power Armor</b><br>
+- <b>Fallout 4 Figure - Power Armor</b><br>
 - <b>Vault Boy Figure - Limited Edition</b><br>
 - <b>Fallout Games - GOTY (Game of the Year) Edition</b><br><br>
 

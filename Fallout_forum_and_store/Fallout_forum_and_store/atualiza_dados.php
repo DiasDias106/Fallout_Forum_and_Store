@@ -172,7 +172,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['update'])) {
         <input type="file" name="foto_perfil" id="foto_perfil" accept="image/*">
 
         <button type="submit" name="update">Salvar</button>
-        <a href="logout.php"><button type="button" class="cancel-button">Cancelar</button></a>
+        <a href="logout.php"><button type="button" class="cancel-button">Cancel</button></a>
     </form>
 </div>
 </body>

@@ -176,7 +176,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['alterar_produto'])) {
 </head>
 <body>
 <div class="container">
-    <h2>Alterar Produto</h2>
+    <h2>Edit Product</h2>
 
     <form method="POST" enctype="multipart/form-data">
         <div class="form-group">
@@ -197,9 +197,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['alterar_produto'])) {
         </div>
 
         <div class="form-group">
-            <button type="submit" name="alterar_produto" class="btn btn-primary">Alterar Produto</button>
+            <button type="submit" name="alterar_produto" class="btn btn-primary">Edit Product</button>
 
-            <a href="jogos.php" style="margin-top: 20px" class="btn btn-secondary">Cancelar</a>
+            <a href="jogos.php" style="margin-top: 20px" class="btn btn-secondary">Cancel</a>
         </div>
     </form>
 </div>

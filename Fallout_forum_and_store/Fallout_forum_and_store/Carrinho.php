@@ -129,7 +129,7 @@ if (isset($_POST['remover'])) {
                 <li class="nav__item dropdown">
                     <a href="figuras.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Figuras</span>
+                        <span>Figures</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="figuras/figura1.php">Pop Fallout Gold edition</a></li>
@@ -147,7 +147,7 @@ if (isset($_POST['remover'])) {
                 <li class="nav__item dropdown">
                     <a href="outros.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Outros</span>
+                        <span>Other</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="outros/outros1.php">Limited edition fallout controller</a></li>
@@ -170,10 +170,10 @@ if (isset($_POST['remover'])) {
                     <ul class="dropdown-menu">
                         <li><a href="loginesignin1.php">Login</a></li>
                         <li><a href="loginesignin1.php">Sign in</a></li>
-                        <li><a href="queixas2.php">Queixas</a></li>
+                        <li><a href="queixas2.php">Complaints</a></li>
                         <li><a href="localizacao2.html">Location</a></li>
-                        <li><a href="lista_compras.php">Compras</a></li>
-                        <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
+                        <li><a href="lista_compras.php">Purchases</a></li>
+                        <li><a href="Descarregaveis1.html">Downloads</a></li>
                     </ul>
                 </li>
             </ul>
@@ -206,9 +206,9 @@ if (isset($_POST['remover'])) {
 <h1 style="margin-top: 100px;color: black">Shopping Cart</h1>
 <table border="1" style="width: 100%; border-collapse: collapse; background-color: white; color: black;">
     <tr>
-        <th style="padding: 10px; background-color: #ff8c00; color: white;">Produto</th>
+        <th style="padding: 10px; background-color: #ff8c00; color: white;">Product</th>
         <th style="padding: 10px; background-color: #ff8c00; color: white;">Price</th>
-        <th style="padding: 10px; background-color: #ff8c00; color: white;">Quantidade</th>
+        <th style="padding: 10px; background-color: #ff8c00; color: white;">Quantity</th>
         <th style="padding: 10px; background-color: #ff8c00; color: white;">Actions</th>
     </tr>
     <?php foreach ($_SESSION['carrinho'] as $index => $item): ?>
@@ -219,7 +219,7 @@ if (isset($_POST['remover'])) {
             <td style="padding: 10px;">
                 <form method="post" action="">
                     <input type="hidden" name="index" value="<?php echo $index; ?>">
-                    <button type="submit" name="remover" style="padding: 5px 10px; background-color: #ff8c00; color: white; border: none; border-radius: 5px; cursor: pointer;">Remover Produto</button>
+                    <button type="submit" name="remover" style="padding: 5px 10px; background-color: #ff8c00; color: white; border: none; border-radius: 5px; cursor: pointer;">Remove Product</button>
                 </form>
             </td>
         </tr>
@@ -227,7 +227,7 @@ if (isset($_POST['remover'])) {
 </table>
 <div style="display: flex; justify-content: center; margin-top: 20px;">
 <form method="post" action="finalizar_compra.php">
-    <button type="submit" id="finalizar-btn" name="finalizar_compra">Finalizar Compra</button>
+    <button type="submit" id="finalizar-btn" name="finalizar_compra">Checkout</button>
 </form>
 </div>
 <div id="msg-card" class="msg-card" style="display: none;">
@@ -268,7 +268,7 @@ if (isset($_POST['remover'])) {
         </ul>
         <ul class="footer-list">
             <li>
-                <h3>Loja</h3>
+                <h3>Store</h3>
             </li>
             <li>
                 <a href="jogos.php" class="footer-link">Games</a>
@@ -277,7 +277,7 @@ if (isset($_POST['remover'])) {
                 <a href="outros.php" class="footer-link">Items</a>
             </li>
             <li>
-                <a href="loja_index.html" class="footer-link">Destaques</a>
+                <a href="loja_index.html" class="footer-link">Highlights</a>
             </li>
         </ul>
         <div id="footer_subscribe">

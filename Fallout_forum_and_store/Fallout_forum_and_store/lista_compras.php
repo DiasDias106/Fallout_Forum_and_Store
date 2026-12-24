@@ -130,7 +130,7 @@ if (empty($vendas)) {
                 <li class="nav__item dropdown">
                     <a href="figuras.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Figuras</span>
+                        <span>Figures</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="figuras/figura1.php">Pop Fallout Gold edition</a></li>
@@ -148,7 +148,7 @@ if (empty($vendas)) {
                 <li class="nav__item dropdown">
                     <a href="outros.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Outros</span>
+                        <span>Other</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="outros/outros1.php">Limited edition fallout controller</a></li>
@@ -171,10 +171,10 @@ if (empty($vendas)) {
                     <ul class="dropdown-menu">
                         <li><a href="loginesignin1.php">Login</a></li>
                         <li><a href="loginesignin1.php">Sign in</a></li>
-                        <li><a href="queixas2.php">Queixas</a></li>
+                        <li><a href="queixas2.php">Complaints</a></li>
                         <li><a href="localizacao2.html">Location</a></li>
-                        <li><a href="lista_compras.php">Compras</a></li>
-                        <li><a href="Descarregaveis1.html">Descarregaveis</a></li>
+                        <li><a href="lista_compras.php">Purchases</a></li>
+                        <li><a href="Descarregaveis1.html">Downloads</a></li>
                     </ul>
                 </li>
             </ul>
@@ -210,7 +210,7 @@ if (empty($vendas)) {
         <thead>
         <tr>
             <th>ID</th>
-            <th>Produto</th>
+            <th>Product</th>
             <th>Price</th>
             <th>Purchase Date</th>
         </tr>
@@ -262,7 +262,7 @@ if (empty($vendas)) {
         </ul>
         <ul class="footer-list">
             <li>
-                <h3>Loja</h3>
+                <h3>Store</h3>
             </li>
             <li>
                 <a href="jogos.php" class="footer-link">Games</a>
@@ -271,7 +271,7 @@ if (empty($vendas)) {
                 <a href="outros.php" class="footer-link">Items</a>
             </li>
             <li>
-                <a href="loja_index.html" class="footer-link">Destaques</a>
+                <a href="loja_index.html" class="footer-link">Highlights</a>
             </li>
         </ul>
         <div id="footer_subscribe">

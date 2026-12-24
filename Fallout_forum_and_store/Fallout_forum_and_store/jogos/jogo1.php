@@ -166,7 +166,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 <li class="nav__item dropdown">
                     <a href="../figuras.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Figuras</span>
+                        <span>Figures</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="../figuras/figura1.php">Pop Fallout Gold edition</a></li>
@@ -184,7 +184,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 <li class="nav__item dropdown">
                     <a href="../outros.php" class="nav__link">
                         <i class="ri-arrow-right-up-line"></i>
-                        <span>Outros</span>
+                        <span>Other</span>
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="../outros/outros1.php">Limited edition fallout controller</a></li>
@@ -207,10 +207,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                     <ul class="dropdown-menu">
                         <li><a href="../loginesignin1.php">Login</a></li>
                         <li><a href="../loginesignin1.php">Sign in</a></li>
-                        <li><a href="../queixas2.php">Queixas</a></li>
+                        <li><a href="../queixas2.php">Complaints</a></li>
                         <li><a href="../localizacao2.html">Location</a></li>
-                        <li><a href="../lista_compras.php">Compras</a></li>
-                        <li><a href="../Descarregaveis1.html">Descarregaveis</a></li>
+                        <li><a href="../lista_compras.php">Purchases</a></li>
+                        <li><a href="../Descarregaveis1.html">Downloads</a></li>
                     </ul>
                 </li>
             </ul>
@@ -251,7 +251,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
         <div class="product-details">
             <h1 class="product-title"><?php echo htmlspecialchars($nome_produto); ?></h1>
             <div class="product-price">€ <?php echo number_format($preco_produto, 2, ',', '.'); ?></div>
-            <h1 class="product-title" style="font-size: 18px">Quantidades Disponiveis: <?php echo htmlspecialchars($quantidade_produto); ?></h1>
+            <h1 class="product-title" style="font-size: 18px">Available Quantity: <?php echo htmlspecialchars($quantidade_produto); ?></h1>
             <div class="product-rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -267,7 +267,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
             <form method="post">
                 <div class="btn-group" style="margin-bottom: 20px">
                     <button type="submit" name="adicionar_carrinho" class="btn">Add to Cart</button>
-                    <button type="submit" name="comprar" class="btn btn-secondary">Comprar Agora</button>
+                    <button type="submit" name="comprar" class="btn btn-secondary">Buy Now</button>
                 </div>
             </form>
             <?php
@@ -276,7 +276,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 echo '<form method="post">
             <div class="btn-group">
                 <a class="btn" style="text-effect: none;color: white;" href="../alterarjogo.php?id_produto=1">Edit Product</a>
-                <button type="submit" name="eliminar_produto" class="btn btn-secondary">Remover Agora</button>
+                <button type="submit" name="eliminar_produto" class="btn btn-secondary">Remove Now</button>
             </div>
           </form>';
             }
@@ -284,20 +284,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
         </div>
     </div>
     <div class="related-products">
-        <h2>Produtos Relacionados</h2>
+        <h2>Related Products</h2>
         <div class="related-items">
             <div class="related-item">
-                <img src="../imagens/fallout4_dlc1.avif" height="150px" alt="Produto 1">
+                <img src="../imagens/fallout4_dlc1.avif" height="150px" alt="Product 1">
                 <h3>Fallout 4: Automatron</h3>
                 <div class="price">€ 4,99</div>
             </div>
             <div class="related-item">
-                <img src="../imagens/Fallout4_dlc2.avif" height="150px" alt="Produto 2">
+                <img src="../imagens/Fallout4_dlc2.avif" height="150px" alt="Product 2">
                 <h3>Fallout 4: Contraptions</h3>
                 <div class="price">€ 4,99</div>
             </div>
             <div class="related-item">
-                <img src="../imagens/fallout4_dlc3.webp" height="150px" alt="Produto 3">
+                <img src="../imagens/fallout4_dlc3.webp" height="150px" alt="Product 3">
                 <h3>Fallout 4: Far Harbor</h3>
                 <div class="price">€ 9,99</div>
             </div>
@@ -305,17 +305,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
         <div style="margin-top: 50px">
         <div class="related-items">
             <div class="related-item">
-                <img src="../imagens/fallout4_dlc4.avif" height="150px" alt="Produto 4">
+                <img src="../imagens/fallout4_dlc4.avif" height="150px" alt="Product 4">
                 <h3>Fallout 4: Nuka-World</h3>
                 <div class="price">€ 14,99</div>
             </div>
             <div class="related-item">
-                <img src="../imagens/fallout4_dlc5.avif" height="150px" alt="Produto 5">
+                <img src="../imagens/fallout4_dlc5.avif" height="150px" alt="Product 5">
                 <h3>Fallout 4: Season Pass</h3>
                 <div class="price">€ 29,99</div>
             </div>
             <div class="related-item">
-                <img src="../imagens/fallout4_dlc6.avif" height="150px"  alt="Produto 6">
+                <img src="../imagens/fallout4_dlc6.avif" height="150px"  alt="Product 6">
                 <h3>Fallout 4: Vault-Tec Workshop</h3>
                 <div class="price">€ 3,99</div>
             </div>
@@ -358,7 +358,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
         </ul>
         <ul class="footer-list">
             <li>
-                <h3>Loja</h3>
+                <h3>Store</h3>
             </li>
             <li>
                 <a href="../jogos.php" class="footer-link">Games</a>
@@ -367,7 +367,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['eliminar_produto'])) 
                 <a href="../outros.php" class="footer-link">Items</a>
             </li>
             <li>
-                <a href="../loja_index.html" class="footer-link">Destaques</a>
+                <a href="../loja_index.html" class="footer-link">Highlights</a>
             </li>
         </ul>
         <div id="footer_subscribe">
