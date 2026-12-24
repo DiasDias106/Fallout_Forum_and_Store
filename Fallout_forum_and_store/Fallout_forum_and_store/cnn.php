@@ -3,8 +3,8 @@
 
 $host = '127.0.0.1';
 $db = 'forum';
-$user = 'Seu_User';
-$pass = 'Sua_Senha';
+$user = 'your_user';
+$pass = 'your_password';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";

@@ -60,8 +60,8 @@
 3. Create a MySQL database named **`forum`** with the tables used by the app: `utilizadores`, `jogos`, `figuras`, `outros`, `venda`, `paginas`, `forca`, `adivinhanumero`, `jogodados`.
 4. Set your database credentials in `cnn.php` and `cnn1.php`:
    ```php
-   $user = 'Seu_User';
-   $pass = 'Sua_Senha';
+   $user = 'your_user';
+   $pass = 'your_password';
    ```
 5. *(Optional)* For email features, add your Gmail address and an **App Password** in `mail2.php` and `newsletter.php`.
 6. Start Apache and MySQL, then open `http://localhost/Fallout_Forum_and_Store/Fallout_forum_and_store/Fallout_forum_and_store/`.

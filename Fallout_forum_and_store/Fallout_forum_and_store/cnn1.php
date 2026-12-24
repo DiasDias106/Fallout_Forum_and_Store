@@ -1,8 +1,8 @@
 <?php
 $host = '127.0.0.1';
 $db   = 'loja';
-$user = 'Seu_User';
-$pass = 'Sua_Senha';
+$user = 'your_user';
+$pass = 'your_password';
 
 $charset = 'utf8mb4';
 

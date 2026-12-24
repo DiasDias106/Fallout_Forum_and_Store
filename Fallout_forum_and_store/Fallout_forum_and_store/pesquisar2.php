@@ -1,7 +1,7 @@
 <?php
 $servername = "localhost";
-$username = "Seu_User";
-$password = "Sua_Pass";
+$username = "your_user";
+$password = "your_password";
 $dbname = "loja";
 
 header('Content-Type: application/json');
